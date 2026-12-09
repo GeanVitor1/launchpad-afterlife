@@ -15,10 +15,10 @@ services:
       - key: LIVE_TTL_MINUTES
         value: "360"
       - key: LIVE_MONTHLY_CALL_CAP
-        value: "150000"   # 30% do crédito mensal de 500k da chave; o resto fica de reserva
+        value: "60000"    # ritmo mensal cumulativo, conferido no contador /key da CoinGecko
       - key: LIVE_PACE_SLACK
         value: "1500"
       - key: LIVE_DAILY_CALL_BUDGET
-        value: "5000"     # por processo (zera ao reiniciar); o limite que persiste é o ritmo mensal via /key
+        value: "3000"     # por processo, VOLÁTIL (zera ao reiniciar); não é proteção persistente
       - key: VITE_SHOW_HISTORICAL_AGGREGATES
         value: "0"

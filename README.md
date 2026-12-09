@@ -7,6 +7,13 @@ Launchpad Afterlife audits Solana launchpad tokens after launch. It draws pump.f
 reserve vs. quote reserves actually deposited in the bonding curve, a protocol-exact sell simulation, the token→pool link,
 graduation, and whether the index still lists pools of a given hour.
 
+**Most launchpad studies start from the index. We start from the chain.** That gives two things a reader can use:
+- **See the index's coverage limits.** Because the sample comes from Solana, tokens the index no longer returns are counted,
+  not silently missing, and the Index Retention screen shows how coverage fades with token age.
+- **Read launch liquidity correctly.** For an unfinished bonding curve the index's "total reserve" is mostly the launch
+  token's own unsold supply; the SOL actually deposited, read on-chain, is usually a tiny fraction. The app shows both, and
+  why both are right, so a researcher, analyst or writer doesn't mistake one for the other.
+
 Built for the Long Tail hackathon (CoinGecko API × Superteam). Research tool, not investment advice. No wallet connection, no
 signatures, no transactions.
 
@@ -30,8 +37,13 @@ signatures, no transactions.
 | **Index Retention** | For the same clock hours: launches signed on-chain vs. pools the megafilter still returns; tokens with no token→pool link |
 | **Methodology** | Sampling frame, definitions, live reconciliation table, sell-simulator validation |
 
-Screenshots are not stored in this repository: they would freeze CoinGecko API values into a static file, and we are
-waiting for CoinGecko to confirm that this is allowed. Open the live app to see every screen with current data.
+### Screenshots
+Captured from the live app on 2026-12-09 (last query 13:05 UTC). They show the app as it displays CoinGecko data, with
+attribution; they are not a dataset. Current values: open the live app.
+
+![Observatory: index total reserve vs. quote reserve verified on Solana](screenshots/01-observatory.png)
+![Liquidity Auditor: every sampled token, index and chain side by side](screenshots/02-auditor.png)
+![Index Retention: launches signed on-chain vs. pools the megafilter still returns](screenshots/04-retention.png)
 
 ## Built during the hackathon
 The whole project (sampling pipeline, live server, app and tests) was written from scratch from 1 Dec 2026 for Long Tail. It is
@@ -51,9 +63,12 @@ cannot pass addresses, paths or parameters to the API: the server is not a proxy
   i.e. data are refreshed at least every 24 h), so visitors never trigger extra calls inside that window, and concurrent
   visitors share one refresh. Before every refresh the server reads the key's **own monthly usage counter** (`GET /key`), which
   CoinGecko keeps for the key, not for a server instance: if usage plus the refresh cost exceeds the monthly pace
-  (`LIVE_MONTHLY_CALL_CAP`, default 60,000, spread over the month plus `LIVE_PACE_SLACK`), the refresh is refused. Restarts
-  and extra instances cannot multiply the cap; if the usage check fails, no refresh happens. A per-instance daily ceiling
-  (`LIVE_DAILY_CALL_BUDGET`) is a second guard.
+  (`LIVE_MONTHLY_CALL_CAP`, default 60,000, spread over the month plus `LIVE_PACE_SLACK`), the refresh is refused. The monthly
+  pace is cumulative, so calls not used on quiet days stay available later. Restarts do not reset it. Each refresh reserves
+  its cost before reading the counter, so concurrent refreshes **inside one server instance** cannot pass on the same reading;
+  this reservation is not shared between instances (the Free plan runs one instance; with several, each could exceed the pace
+  by at most one refresh). If the usage check fails, no refresh happens. The per-instance daily ceiling
+  (`LIVE_DAILY_CALL_BUDGET`) is in memory and resets when the server restarts: an extra brake, not a persistent limit.
 - **Failures:** a source that fails is reported as unavailable (HTTP 503 with the reason). A failed refresh may serve the
   previous good result, marked *stale*, only if it is under 24 h old. Missing, `null` and zero values stay distinct; nothing is
   estimated in place of missing data.
