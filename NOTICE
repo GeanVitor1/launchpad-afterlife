@@ -1,0 +1,13 @@
+Scope of the license (see LICENSE)
+
+This license covers only the source code and documentation written by the
+author of this repository. It does not cover, and grants no rights to:
+
+- Data obtained from the CoinGecko API (https://www.coingecko.com/en/api),
+  which is governed by the CoinGecko API Terms. This repository does not
+  contain such data; the app fetches it at runtime with the operator's own key.
+- Public Solana blockchain data in data/ (transaction signatures, account
+  addresses, on-chain event values), which is not authored by us.
+- Third-party dependencies (see package.json / package-lock.json) and the
+  bundled fonts (IBM Plex, Instrument Serif: SIL Open Font License 1.1), each
+  under its own license.

@@ -1,0 +1,24 @@
+# Render Blueprint (plano Free: 1 instância, sem cartão; HTTPS automático em *.onrender.com). Nada foi implantado.
+services:
+  - type: web
+    name: launchpad-afterlife
+    runtime: node
+    plan: free
+    buildCommand: npm ci && npm run build
+    startCommand: npm run serve
+    healthCheckPath: /api/live/status
+    envVars:
+      - key: NODE_VERSION
+        value: "22"
+      - key: CG_PRO_API_KEY
+        sync: false          # colado pelo titular no painel do Render; nunca no repositório
+      - key: LIVE_TTL_MINUTES
+        value: "360"
+      - key: LIVE_MONTHLY_CALL_CAP
+        value: "60000"
+      - key: LIVE_PACE_SLACK
+        value: "1500"
+      - key: LIVE_DAILY_CALL_BUDGET
+        value: "3000"
+      - key: VITE_SHOW_HISTORICAL_AGGREGATES
+        value: "0"

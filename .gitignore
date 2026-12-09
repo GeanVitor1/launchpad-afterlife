@@ -1,0 +1,14 @@
+node_modules/
+dist/
+.vercel/
+.env
+.env.*
+!.env.example
+*.tsbuildinfo
+# Dados da API e respostas brutas: nunca versionar (termos da CoinGecko)
+raw/
+data/pro/
+data/census-*.json
+data/reconcile-*.json
+.cache/
+src/data/snapshot.json

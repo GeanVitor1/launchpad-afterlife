@@ -1,0 +1,1914 @@
+{
+ "version": 1,
+ "description": "pump.fun launches drawn at random from the Solana chain (pre-registered methodology, commit 813715b). Public blockchain data only: no CoinGecko values.",
+ "drawnAt": "2026-12-08",
+ "cohorts": [
+  {
+   "meta": {
+    "ageDays": 1,
+    "windowStart": "2026-12-06T13:34:21.000Z",
+    "windowEnd": "2026-12-07T13:34:21.000Z",
+    "populationN": 40582,
+    "failedTx": 2205,
+    "drawn": 100,
+    "seed": 1001,
+    "observedAt": "2026-12-08T13:34:21.000Z",
+    "source": "Solana RPC (mainnet-beta): getSignaturesForAddress frame on the pump.fun mint authority + getTransaction (Create)"
+   },
+   "rows": [
+    {
+     "signature": "vHNqtxFMwX8otgF7Vh163ZyuZ826ZMpbR1bqsvsZG3Cdrj12TXL47316uQd5hzfRbvFPcHv9wT5cCYxPiMxH8Fi",
+     "createdAt": "2026-12-07T09:53:23.000Z",
+     "mint": "8b4tF3V12nsyPEoFYu9zeWsS8WWML3G7vax5MhLTpump",
+     "bondingCurve": "8qowcrpsd4dDkkXssEv188XRSJ9hQVEDmSGJYw6ejg4J"
+    },
+    {
+     "signature": "4ZeCnP2hwoq1wLdAQsiGpLCMXoLozqTsNPjD1mmRtp3mRdoKUHbnTHHzvqCCAEuAe255DngRvbm1PmHz1kVqjX9o",
+     "createdAt": "2026-12-07T05:40:39.000Z",
+     "mint": "DcQwGd8zUdhweyX99yBSS6Q3iKj5Z6bBk666iySapump",
+     "bondingCurve": "uSk879J7e6eNqEJ4K4aBr3xoFCRFegWECtkMpzefbgj"
+    },
+    {
+     "signature": "59hjxXsRVmB59hdGM5YY8wDxzatAsw2rx6Pn9LbybBdpa32FDc68HwHYGYVEtob3jti9RPqwhxajEzBayRrwcCXz",
+     "createdAt": "2026-12-07T10:44:16.000Z",
+     "mint": "2wJQWHBvE22iDveXJtTNEWFdcYBB7KgFHudfHRPdzw4E",
+     "bondingCurve": "4G8m1Vcxmwbm2nt9THfokowV4QhJi1BMZfiMmuJrhkbP"
+    },
+    {
+     "signature": "34zewRBCAWYecmdtTNHtX2uH4Jj28vrLW51NJD29tY1VuwFunrf5cstdjsPXC1LfQHrxVLmqCQqyASYvmGrW8E9b",
+     "createdAt": "2026-12-07T03:57:50.000Z",
+     "mint": "4NGt1nK7bFfW1ni9JCk8J86BqzvXw9FVBQN7ZTYqpump",
+     "bondingCurve": "2iQDZX3DKqWgc788CtKpaxMZrosj4CuQ34PCWjcVpPr3"
+    },
+    {
+     "signature": "3NFV8ttTsmcE79hmzMKD4jrQ2SqoyUnTb3tpfZTqthEFVqh4RoSQBiHdBjbfgwm2DgHyZvWKiLzkGcduowuWPJQt",
+     "createdAt": "2026-12-06T21:09:04.000Z",
+     "mint": "CHwHfYCU413fvR8BYUTfh8yQ4Z2UW5MEZbBJNRz8pump",
+     "bondingCurve": "CfNDYufkmXogUckM3ehtmse73JqWy5CFNDKy9YqQLuNm"
+    },
+    {
+     "signature": "b4htcrqkpRU7EVFigYLPtiT9WLtdf54a9UpqXFx9JrnWq3hwZRjQ2BY9BopnQvLZcFuQeNTuGivMGwh2k9noPMf",
+     "createdAt": "2026-12-06T14:14:44.000Z",
+     "mint": "JBmL84Um7jwgGjGAnaKTYDJMquNb9f9V6JpMj19Dpump",
+     "bondingCurve": "589VKhRVV3NbJDdSvZKAWPNkgJN8iTp5aXFdwdqfbKGb"
+    },
+    {
+     "signature": "2h3xJNfQ1MZtRNY7omvjAgipA7LWpgtV4ACbNoxHG6VTw9zabz7kGiqf8N3kDqNHCVkewdTzo7sDVVoswEAh3Vib",
+     "createdAt": "2026-12-06T22:26:55.000Z",
+     "mint": "FyNDDUb8RhwjoJUsxgZvPRHXn92VDJWz2V8vPTAzpump",
+     "bondingCurve": "AD8wzdp93KA1MvweoVLUk3KQSnJ6Cmqw83Kvfx51ZKxD"
+    },
+    {
+     "signature": "39Jhi4eCssTTnAnXfNz5ZQ54LaDH3hP8D1yRGRJ5PGaka5FxGRWeLqhyGjdpPTqkdhxT7VdNNtiQzGp58Q6qe4Lj",
+     "createdAt": "2026-12-06T17:19:05.000Z",
+     "mint": "HqWkGN6Q8ZC82vivRVbcsGBqfSAwXKm39yGB9s7Dpump",
+     "bondingCurve": "Hy8nqk22wUNZeRJryy31hERk45R9exQQ7ZRWrnFty6nu"
+    },
+    {
+     "signature": "2HWiFwH8N9iPbo7e2uvx8w9PpajKGwXcyDE8yKm9Le2ieGAfBemko5buUATVbsAiwYt2BaPNxL3RuxxaXg2qcUFt",
+     "createdAt": "2026-12-06T20:40:27.000Z",
+     "mint": "5uQNqMBPXkRgRvJGeis31YNXqwHs8RgtkCTZKAM7pump",
+     "bondingCurve": "AA2yrdxk3iRTZq71xrVL6TqXYJiMFV9ugzqtHQFDw4nv"
+    },
+    {
+     "signature": "4NFUaWaxAEYdQWkXtfsUxn644jtQjtMZDyQ99Y9qbffEod9VyRUNsWmZPLhvjPKuAnscptZD7Hc6YsYQ22fn2LgM",
+     "createdAt": "2026-12-07T03:32:46.000Z",
+     "mint": "NGTRzEyGBSJibkukLKMqbiC4fKy6RMny3W8nHEspump",
+     "bondingCurve": "J4BMKWd1k66SXUXzH1USg76Scz19qPejPQuCnQrKeihx"
+    },
+    {
+     "signature": "45CjS3HMnb2ZU7CJtxpo13V2xt8E3GXZR8fuzaXQKbSXdcojtNsis8vwerhP6R7NBhaKbX46KVfxxYEQFGqFeAsG",
+     "createdAt": "2026-12-07T09:35:32.000Z",
+     "mint": "5sNe5wT49PRpkbnFuxCudctfz5UwxJxD21imXQJ1pump",
+     "bondingCurve": "BXD733WLkah9ajUcjK6mEyYKtXE4CstETzHeATxSR5hX"
+    },
+    {
+     "signature": "ZpMTWtHvvUJkQFJfEiY4EUY4yPm1DPL91iWMQ5Q6j89EZAW3WD1vsPy4Wy6cXiYjzfCxinjCwJpCSDYvpqSxgAT",
+     "createdAt": "2026-12-07T11:14:44.000Z",
+     "mint": "28ZMCNqeYcspWwirDuuQqtWxAcftgLLtK6v3DC5Fpump",
+     "bondingCurve": "Gkw8h97Jaw29uGxkiUU4v6yoAhBKoxnzsZVWTDiUCF9X"
+    },
+    {
+     "signature": "3eeACqnkKaKfcCtAmLeoMRUQkwYvz9fEW28rLFSvjBJu5NbEByoe9wfNKgg9aiGuV55fFygNMrezumwYkxg7Vg1n",
+     "createdAt": "2026-12-06T21:38:46.000Z",
+     "mint": "DoZVeMNNtHX6MHbgJMjJ8U9ZvDwsyEBWLWQwRBxjpump",
+     "bondingCurve": "22v3eichBZKc25dLDpizoGeui5wS4NSqBQj1gWMAZeQ2"
+    },
+    {
+     "signature": "42egNe3tFpRxSG7QzZyRwDTVRUvMeYskYBqNH2QDS6WnsTASAFvzq9gdFMUCvAGfxzgN3DGZCiYnqyC3TJy25mJG",
+     "createdAt": "2026-12-07T00:04:16.000Z",
+     "mint": "2Ze1cdtHpT9P8vSWYmnDVkEkQmr2833Y9dPVjQLypump",
+     "bondingCurve": "8zCCogr8P3PRZJvgsLNNHaqeCYxZiez9UtY2oLYiYAoC"
+    },
+    {
+     "signature": "5Zog5ob8ZN8aqE8Bc5jzLytfkadQeY3RKD139PzBprWSB8VC9Jehmeck2vhUS5N1aysmEsNwXQKxJc82N56RDADE",
+     "createdAt": "2026-12-06T17:27:09.000Z",
+     "mint": "6N9GbyvsRmt3Y6Kms2pF5brgzTDzpYCGwBZbsW3epump",
+     "bondingCurve": "CiFPKDE9nBTUHQaNp3pGPGHst9Z15p5PCtmpf7xgnExs"
+    },
+    {
+     "signature": "4QnSC75jBKrWMBcVGP9Kvxrt1gw7qfLmJMKDpVX6DMHpUwtiF7XtfQCeHu1T4Dt9rbBLDkW82asXf8jYsNmKQY6H",
+     "createdAt": "2026-12-06T20:38:19.000Z",
+     "mint": "5LMSTFVBeoXDxaR8ZPjRD4sJeL8FwnnSi9yz1bRupump",
+     "bondingCurve": "Ep9dNQmm3M2RigGucA8h4kmkKuhoNfMzP8Uo8bALR3jW"
+    },
+    {
+     "signature": "4fBwaBjXkTLKU8ew4sANywCaEfMGaA5hTRoYfczWcWVDKmsxaV7ct91uci9bku1XEZEnBeHm6dboYAxPHE6LC5vg",
+     "createdAt": "2026-12-06T23:04:10.000Z",
+     "mint": "2bCtEeY8yzqtNXtsGoCiYBLiCPQ1BbN1kaKNFqBopump",
+     "bondingCurve": "Cv3AGc7kABXnqUgQgs1kErNeN8P1XvMzWz9XyVmV87Y5"
+    },
+    {
+     "signature": "3ku46aQ9e9bcx6GKgy53MS716ZjDQs4LqpB9RxmtrNY1179YocckuWv7ew9avxgZFUsiL6cmaCnpZnTWGKaAoBUZ",
+     "createdAt": "2026-12-07T01:03:25.000Z",
+     "mint": null,
+     "bondingCurve": null
+    },
+    {
+     "signature": "4Mr3Ss2E88xsXst75X1ZpBVhPNRza6QG1vf3pq98KKDyBLmDBPTR83Xy7iXi9E3AK4kG1wr7UiqdNmuWioDsfoE7",
+     "createdAt": "2026-12-06T18:46:31.000Z",
+     "mint": "7s7NGTigRR4eNdsDNo3bizDs1Fo1FHP3aVaMTrdDpump",
+     "bondingCurve": "VmyR7rm3DSxEfUUtwkGwzktJVJBeA5GMPHLRVn3Rv2S"
+    },
+    {
+     "signature": "41gH4JjH9dju8Eg76eLFgSjrdUa2XEUEDM4VcHSU2krEbL3Q4XJm26v1BGmnhEwgVPSShkteaiakEsHuF8y5atMf",
+     "createdAt": "2026-12-06T14:19:39.000Z",
+     "mint": "G4JHaX5EZoKRZBSPrUTfJ7TSi6i9m6xf6KhmjdXYpump",
+     "bondingCurve": "5tJFVrb4X71aE6jwasa9KZGnHnTaoxXvvtiGPATju4K3"
+    },
+    {
+     "signature": "5eG7v8FrFBsXq3mhbhfdpfmBeU68eN5wfpTMy5UcCDZPVEoCzzYcLM4yZmZcPtgjrAdB4KTYcTUDvN7P2K1JnACo",
+     "createdAt": "2026-12-06T23:43:53.000Z",
+     "mint": "4mWFZUDRdbHguhxZEEcpQD793MuuARuaQRpMCQH2S7Mf",
+     "bondingCurve": "4Rev22bywnD1wvFrkDXgvbxw1ce5gMkf6dPVWCTrLDoJ"
+    },
+    {
+     "signature": "4Nj5k8TARuMsSu98jmkBk7KTxHx6U2ocdSj6d8ZFEmNGBB72RiAKUSFonmasae6DZV4132VesKX6pMm3hSgnj24r",
+     "createdAt": "2026-12-06T22:48:12.000Z",
+     "mint": "3K8eyuZRbJuLuijX132kd81uByii8uc6CuFNx8FQpump",
+     "bondingCurve": "Fmy9zmr1UgaunhNe43s4c1Mvmr8csH5rKr6irfpESGqz"
+    },
+    {
+     "signature": "27VpxzSTimA64rt6gwijW2r8df7Vg2pAXRU9eXnMBVPbabufdWyHnkvfeQbbVx7Wwoi9SJa2H9ZNZDMEi1rWNTPe",
+     "createdAt": "2026-12-07T05:20:52.000Z",
+     "mint": "ExXWEhquRB3r2YKrTsQCMLhmGHXdmi9EsgvShSmjpump",
+     "bondingCurve": "4rtzTFzXnJcSrN2yadtxkvBEj39HZCRNciWdUyqrsKz6"
+    },
+    {
+     "signature": "2pXGS4QXQU9BvKzTvZrQ2pRi748EQr1y83fzbVYe17FdpGReZavm6WKBGVD6rRrb1mDqhDPmw22hMi4wFb438aNE",
+     "createdAt": "2026-12-06T20:31:32.000Z",
+     "mint": "FuvqX92vtNc7SAtY38P4cithDQ2rqo3WKGGRRTkwpump",
+     "bondingCurve": "7juTpEVxQxARPpv2CRBUwo2wR5fNMmZzeTHzmL1sF4Kn"
+    },
+    {
+     "signature": "46oHtjJaEwoQ3QQZ2YgifBgJpVAATcAmgigRweeYpeJ68TUBBus8mHHkGc4eeZTJr35h4Rzw9cvDESXQEUNuoX17",
+     "createdAt": "2026-12-06T23:51:12.000Z",
+     "mint": "EFCbLF2jdyGKPV9VpMmVji9vx3RudPAoMbvPGJcepump",
+     "bondingCurve": "447bfFgxqT7AaE469dnvcHxmYAsY4vRqCShDxv3eZ1Cx"
+    },
+    {
+     "signature": "zK9C4ew3jEvVMRJeZrS881oTSZHxEEZ9XVEtCMixv312VZRKGFjhUbTLpV79YtyNaCjFvGeWo98oE6FYAA4VzmV",
+     "createdAt": "2026-12-07T11:41:23.000Z",
+     "mint": "7KrzwRvoZE9A1ZH6gXuHpmuejXpNxmbFDKAVcsc41c8d",
+     "bondingCurve": "2We82QVybcdR6nWE7yb2RWb2CXs6meB2aTUz44StdDet"
+    },
+    {
+     "signature": "2KebEmiDBVbjs6vdE3x1cLs2VuWG9ReTZc8Ld7GdEXRAmLaMDKawzjkkPj5C67KNwkEWwnGsdGkpqaZgkRQWy8tL",
+     "createdAt": "2026-12-07T00:47:12.000Z",
+     "mint": "J1GWauYdYYCXDcHNy113iN7pHRNNKSqsib7VnPqhgUny",
+     "bondingCurve": "62mFJfEvCgy8G3CEZsbNra51KEAdXRUeDFQ9cFCtFWUa"
+    },
+    {
+     "signature": "5yTiwDLz4zwezPnQAuDFGdGNJazNaKTCGtzefxzXvof3fPeQXTFVM4fQ1fpUQ7vitbTiPz8jn9tpYuBpLh4gcxJm",
+     "createdAt": "2026-12-06T18:27:53.000Z",
+     "mint": "Bxz98Ty5w5bb5oBfMsQvzqPbZd2AZbqkqR4oDxj7pump",
+     "bondingCurve": "EpjNMQHtycBhbLEmq5EbTgQwXUTNwSn5eZDUd32A2dza"
+    },
+    {
+     "signature": "hmBdu3q6HhtEYNnMYMoEXj9PuhuQoMTpoGqaAHFfw8czqgq68XpusSFwSMYWpmtKzX68r9ayQEDjgr3vcDqSLxz",
+     "createdAt": "2026-12-07T00:04:13.000Z",
+     "mint": "FJREUa5z914aEsVWiaymoWas9LRUYbs8BhTLGmfDpump",
+     "bondingCurve": "4HJAGF7nJhha6xxkypHMEwFq5pCEoNpe7B7HBpWS5kvN"
+    },
+    {
+     "signature": "9Urdjsy84mvgXUus4AuqbzzoenE383axgbeoMs5JKN91tnaHVWhaKqQSBTM1HDDy5FtU7JqvHK1vjWMusoje3Eh",
+     "createdAt": "2026-12-06T22:37:25.000Z",
+     "mint": "DG1qdYNhMv9CAtdN6uxszzxhx5Tt9JhgCf2GAH9jpump",
+     "bondingCurve": "DfU6DsLc2r8kbngjPA6xSmei9XcKsKYhwjAs5dHTJ8nu"
+    },
+    {
+     "signature": "4RhFy58tptkPJyufSDcjxtuPUARMHGYgPqSdm5WFrftaPPBW1b1jWyLvgBDrHGuuvQThsTpXv4ndN6DF62Rdtdgf",
+     "createdAt": "2026-12-07T00:01:03.000Z",
+     "mint": "47yzzpEwha3vgYRoYrFPo6EdU1kib6QvW5a6G6dipump",
+     "bondingCurve": "wvQqzc93w6aeEjn16xvcXCgDhAuntunUhV63KyPcE8L"
+    },
+    {
+     "signature": "38ZqXfo1XgQWxt4z7ePHsYsZPsyjECpZB2oYaGd1DDdtaF2QvfnZUz7rmjVaeE17L2bSXmjA4YaHemKM8eAajrPi",
+     "createdAt": "2026-12-06T18:24:44.000Z",
+     "mint": "CuUsXDF9V1RQNfubwHNcc5UsmeUYCahtK7Z7x4uVpump",
+     "bondingCurve": "CFNJYruLzcbWZ4Kv5gKXR5kheUxQnAWJ146Aq4Qvk3bb"
+    },
+    {
+     "signature": "48vu8zU4JVunyh9jY4WsUibryowKVvhuvPYQjsQuAJVLjSmcq4uPMchUDrHQ6UmmUL8kzwGxeB1bpfDWhF5r7t4r",
+     "createdAt": "2026-12-06T17:54:13.000Z",
+     "mint": "AwpDSMkTQww2dgBfo6d3qzLTtr1nXE8NjfBMb497pump",
+     "bondingCurve": "AVi14CY31YNubjnVuXgxAtXavY5bDn7D3WnFtKd2MUDD"
+    },
+    {
+     "signature": "54fHuvyadT4C581zkvBTMudtHn8Wn3zbeccLz6ePfMC2nr3q4JJJuavXYxsns6pHRvFppKzVjJyAThFt7UR4AAeH",
+     "createdAt": "2026-12-07T01:34:44.000Z",
+     "mint": "77mpSesDLPGkhoLqC6ZLuRiXRyK9Qqin49eCuA7aefqF",
+     "bondingCurve": "A3TQiqzbt1KExMzQuXfmKwyexBnmCo45ESZ1DTByYWE6"
+    },
+    {
+     "signature": "JrC17b22K8TBKRubYuvFibt14r884xpucYVEnSZK4SnwvbU9NWi81NmbGpajAkWteaUrPapBrmE44YZQu82ueSM",
+     "createdAt": "2026-12-06T19:12:59.000Z",
+     "mint": "FPNJDpwvUHu47T8BSay5ce1s24dGKH8LjiXGT5jLpump",
+     "bondingCurve": "E2RJ9gKS2EXGaqp5VtJwPBKafKvfsxjmxWTfQTt7jRiA"
+    },
+    {
+     "signature": "4SP4hPz3gnsYGNUKjwApAXuxVKmd6R7CqfK4KeqqLhyPhXp4uz5QsQtNDdF4n6zd7qH4vUBGuR2Cddu9DD5sfmhv",
+     "createdAt": "2026-12-07T11:38:26.000Z",
+     "mint": "7YSpn7S2mJfgC1sppJ8S3RYG373LJDzG68ihpqWQKYPJ",
+     "bondingCurve": "6haE6sRjK4mWXjoR2JCgGvzD6WYZKQftZGuCD4zA4efn"
+    },
+    {
+     "signature": "2fXGe7v7v2KNbvaJz8hkL5bCtpDDPrz5ByP4bPUBxMunPvr77x7yqTEtWjnxQ2bnLuufokMg1QhUAt7STYnTRcJ7",
+     "createdAt": "2026-12-07T00:01:10.000Z",
+     "mint": "8N2U6Xo5p4VcUm2LSkFLn19v8rqALGFDbMj3y7Urpump",
+     "bondingCurve": "DkSiwaxSbBFMU36K2EYYDhSd6Cq5RBDTepnZ7FZuiqGU"
+    },
+    {
+     "signature": "eVPRohdE9TfaAnjBRku7xvgQUWmNYegD3uHbt2ZxFML2Cx2uyNZ6yiVx9vaHariUEbAuVdrswDe3EW1d9hGSFF6",
+     "createdAt": "2026-12-07T01:56:01.000Z",
+     "mint": "6DKWKxUmYaxsFASKbaY1n3f7nGdBx1t5KWNfdhqspump",
+     "bondingCurve": "4vVEP99rm8jM3ie7ThNe8zxMK5ZACHVV1iKi3WX1cGHa"
+    },
+    {
+     "signature": "2YDnb4Mg3wHjnLJSzNL7ZoLskQ8Zi9SxLLoJu9SEdzyKCpLxjNbyueu5dCJ95NuNGWB6WZD13SuDAZPg87FjCXyD",
+     "createdAt": "2026-12-07T11:34:46.000Z",
+     "mint": "6APDGF8DzTsBYdw7QppEL6Gy636McuRbMP5jWKaCpump",
+     "bondingCurve": "9vq1Uemh4Foz1BWJMqvuBh2Gq93dCd2JjLKkBQ2KR1xX"
+    },
+    {
+     "signature": "5Pq6XkfBDZAAHjfWutPJrnXz84wnrx8p8KZWJpvqetXwgrBWEovLbsDnj7dDsVWGh1awgg8XBPEQKPyZLmCw1EZq",
+     "createdAt": "2026-12-07T06:12:07.000Z",
+     "mint": "8BXLK4KwEqXFugdzixYSGSoyxeq7pe7Ax5CyMAxevZFQ",
+     "bondingCurve": "GyuxJwUTMEreLVkR3BaGXqdLzACWWTvE9rAuqaLBkd9W"
+    },
+    {
+     "signature": "49dNa85w5aqqJJ8g3ShEzATuCNwqoUXt3LDD7rGKb6sBjm1EUGg1mxoGytzo6ac93VTUGQoifEYVW5mi9eBDccFr",
+     "createdAt": "2026-12-07T04:29:39.000Z",
+     "mint": "Deqh1iEPvco7g5wjZH1JJMc7ZANktoku2Q2Unm8Hpump",
+     "bondingCurve": "AD95v8wRK5qf2WKBnNopWMahmgeg1THfe6zsfZ2EHXX4"
+    },
+    {
+     "signature": "3PXogEnSgEoSLnugTAR9RQQ2L16SJ41dvdsNGJogpUD1nmTHXVtrweg5cEuwKnrSXUrqFsPMMsbnb2M89NkXku15",
+     "createdAt": "2026-12-06T20:54:04.000Z",
+     "mint": "8w3B11scCA4KTnziVQfqihaJncE34ARMRqbt2PEopump",
+     "bondingCurve": "EDUGxcVKaD6397RcwvuRfYAQwWthFY9nSjX6zrDuNkCs"
+    },
+    {
+     "signature": "2QphJ4fbnXi7GJGgiFE4LXnqiADuXAVPsHoexYeFqJBvqresgxrYe5HC22k6rMZUaMzasVzuLDAkpv4ScqY8eyAD",
+     "createdAt": "2026-12-07T13:12:56.000Z",
+     "mint": "B2gnWuBV27J6AaY64DqPrU5yQ3QyJzeEWe5P9VPypump",
+     "bondingCurve": "HBrsSGVAE4xQVPuYJH5qnyN89edqp3AD9ZDK6ezEkLpY"
+    },
+    {
+     "signature": "3r4jEmWJwxEJYtDt51padDuKnm4CufRXBGVhuCDuP4Wo1rkXjmEuWAwG3beajjxUqTgWw5E5btnuEDGxZsx5yA52",
+     "createdAt": "2026-12-06T13:50:33.000Z",
+     "mint": "2g3uZNcLZQD5NKaywVbJv1etSC1MzFHR1XYU7Q4Tpump",
+     "bondingCurve": "76WovbTU7wFNccEh19VRd2X3PxypfnLwSXeUUkzfR9Tr"
+    },
+    {
+     "signature": "4pydfr3ftmnmYu6EruZQ24PjqYVhH8vN8UUUFcBCynjiZWgCBb9e9cwEYS1cgqaEVtwkq6ReRpWbxn196Uojd9WK",
+     "createdAt": "2026-12-07T03:02:46.000Z",
+     "mint": "9VUvqq71GQbTVy2cPGhNwyzJVBye3fsLAzHTThwKpump",
+     "bondingCurve": "E46pjYLCEqncB2C8PFn2JK7a23To1kaPygEpzbMefDqr"
+    },
+    {
+     "signature": "3UshD2zu7PbngV9cU1eGvvnezMu5MYToJRo4mrLpTjbkjVnHR4T8YApTnB86cCwsAXnWBEczvFyjkbRW3f4vrmiz",
+     "createdAt": "2026-12-06T22:19:11.000Z",
+     "mint": "G1HkD4TcJ4EF9YGuYGaZ3qoZT45dHzpUgL68U99opump",
+     "bondingCurve": "8nuvSoD5QwJnjX1RLvBafXt9L6FhrTmUoxhhPEwJ56Mt"
+    },
+    {
+     "signature": "djthpi8S5GomgHxpA47Qq2CCgAmUY2N21UPGRB1Saen1BPBfYePr6ithFxndTHkT1NDRqZuWfzchjjBda51Chby",
+     "createdAt": "2026-12-06T14:55:40.000Z",
+     "mint": "ABZJibYHUVzVuAyrzer6Ewr19NH75ssdoeS2hjd2LMDh",
+     "bondingCurve": "6YQ8RRUv1JV5DBD8Q2b5SnmfKj1rBWbQsNy8MGpmyD1o"
+    },
+    {
+     "signature": "4sUHbV4fKQy1Uqp3vakXtQAxXD83fjpC9VzZ3i3AtrQxLxHrrdhunTBPKVphweZFC12Br7RACRn3VrtAGvvBqD2d",
+     "createdAt": "2026-12-06T21:39:51.000Z",
+     "mint": "AFC2xueKsMMv1pfYYtmmMStRaWmnUHnyNX2rKunppump",
+     "bondingCurve": "EKSkam7MudTsEpKuw94xsp6iZoUzJPYNuf34fjxZ5exB"
+    },
+    {
+     "signature": "4sPDAgaPbhe5adpPFMhCmDsi4XJWfZqktXyppB4DrJaGHRYvnmu62P2fxh9QhpZR8CQPLsQ4CXHoW3b3JSUTLckm",
+     "createdAt": "2026-12-06T14:42:17.000Z",
+     "mint": "EK6NnLLjKHMGitnCTeoxiWLcPuLhnh7iTz3HFvDDpump",
+     "bondingCurve": "znATyt7trKRibW7PdkgapLmquRhu7H1y4Z4r81WoZh9"
+    },
+    {
+     "signature": "67aaGwRtdNx6ayAGxh1pkpoLkARZhvjXZbtxip2HxVwPGbxVwPSwy82xbofJQEH1CUfdcyFWrBMNHXgSs7eXifWs",
+     "createdAt": "2026-12-07T09:14:11.000Z",
+     "mint": "BFqcRtZBFi6NLqEGwuHRYe52TdWaQiMbuDH3eUippump",
+     "bondingCurve": "77j1cgg85Ha6BgNYjJqsA7yb59PnfLJpMDHiKgiZ7MCm"
+    },
+    {
+     "signature": "5mv2FXkMwsp5eDtZAneE6hJ6N3CprQ6Z2Y5FWnb8LvWamytfnn4xV3PFTQnSf1LiDBzwLvwGXc3eZoU99bbLMKo1",
+     "createdAt": "2026-12-06T23:43:58.000Z",
+     "mint": "AHdPTENY6dkGWWdTfmxPJ7dRDnUMgJaJCjD1usztFXjo",
+     "bondingCurve": "FmrLZ6yFsazr9rBTHvD6ufit1s78QKoFQwPUJmp5ByBW"
+    },
+    {
+     "signature": "2FGqyubngKJu4jEYQzKg8qo3R8RrDwcGoMKMNxBQPNnaTjfCfYp9eV9iYztxHWeSCgDzrQoTxhUeZHe6B9bZmfxK",
+     "createdAt": "2026-12-07T01:53:08.000Z",
+     "mint": "FXUUsPdXw3LRFTaeJmtAWYzchyVEeQgMRKK6nSCrpump",
+     "bondingCurve": "C9Uqtqgfrj21qfnAF7P5sZ5xRiHefVt8s89X5ukcuYDZ"
+    },
+    {
+     "signature": "4muqs4rgguYtBWhya295ggjsyokRaU8be4rjpVEfC82DgNcdXsfwiDiYmUHWGBwmiU4NDNLBoT6vKpJ9JxYS7EJz",
+     "createdAt": "2026-12-07T00:11:03.000Z",
+     "mint": "2bzEgw3SJuPskwoeqfid4GjHza7Pkwgq4cAbY3zwpump",
+     "bondingCurve": "2DnUnTALhZTBuNnhprkwxUSJ65q7EGa5aJzk29fYRbrg"
+    },
+    {
+     "signature": "RHZBrqZopggHte1UsUxj23WdwSTKpFNoj9RfDehLiNcbnqxnbS5TyQKPN9pYaZYEcJ2nS5tv3TAD39XM9o9umx7",
+     "createdAt": "2026-12-07T02:25:28.000Z",
+     "mint": "66KaYrrsrBodqwauijARaQUrvmh7v1DUuPkwmsCNpump",
+     "bondingCurve": "Hpf4w7Guge92PrQdGtuLjV6zYXLMFWBRZ4U2WmmWJYwz"
+    },
+    {
+     "signature": "4M6b6HX4R5ViLSDYA6ATkyCzTHkfGo7ZT49tcDbhc7gNFCKLZrSuh8BF5ZpLwoKGgHoLRyK6EkUdJ3EjFcH6TPyY",
+     "createdAt": "2026-12-06T15:42:35.000Z",
+     "mint": "BwhR2F9Go663d97nwHsLYx8zDmLK5kewQ5i8XUE8pump",
+     "bondingCurve": "8RpoVYnEBqs3k4eqwPEgSp6dZvbncPYA2G4wZKLpVb4M"
+    },
+    {
+     "signature": "5YaBwAmxxen4S2JkZZuWbf6wQcxioZbr2jbkaTCcVh4dyQiKYYhkM9G1hHKZG81gD6bBfVuQo5v7djhq3zFh1fF5",
+     "createdAt": "2026-12-07T06:44:33.000Z",
+     "mint": "FXbYrLHy9jtLXr96zBQ3PkaLJbr7SYF45oipAmkpump",
+     "bondingCurve": "25z3YRC9sZBoMTq53oGioB2Xx8hrFN4jEKfwZsKgBt9v"
+    },
+    {
+     "signature": "2JCA5CK6ak8MNFHb7YKMYafyEu3XboM4fdiEaoYshq2ZEoXH3A17iFjj6oLEwoZZ4K4PLdym7iKHgUyM8fWYcbfY",
+     "createdAt": "2026-12-06T16:27:41.000Z",
+     "mint": "2DEu3Dx7hZf1PRYwJ9TUCYQ99vc8v73TVFKzzBCnpump",
+     "bondingCurve": "4p2ND72QUMaQBphkjzZGN7APu4ixyzSKwAvtD6ruWAzN"
+    },
+    {
+     "signature": "66xK7D99fYy5B5e7tK4r6iPT1ZNRkJFmdoDPUCG2iWJHmLmz17PBaKxntgtZCvUDVxf73mSp7UMAdHkSHdbnCBkK",
+     "createdAt": "2026-12-07T03:46:50.000Z",
+     "mint": "jH1LCbxZqKvCrPT5Vv4b5MFskEqLbXVyhFEf8TPpump",
+     "bondingCurve": "6cPLSGY8thSZToTUBZqqRj2Jkp4bB1FMuNCDdyU1ckHL"
+    },
+    {
+     "signature": "4GXr3BeNykA7eQro2FhWEHGgpt5JfM5vfgrZuNZqb3t629qypMuTV5CrxjqCBBZKGjBFymPqC3zMDQfFDwTYCyfV",
+     "createdAt": "2026-12-07T10:22:51.000Z",
+     "mint": "5GymEMnTQ4CKKjTPsPME5eVoLSHAijTWSCtxMHwBnBaw",
+     "bondingCurve": "2wpDXAffjshNSHaNZL8DSRZWaidm4AczSWsvkgY3BhRA"
+    },
+    {
+     "signature": "4GZGRzKg8RWLzBSycNoMSxe7fniG51Aj9ftinGZkeq8poesDQ4DFwaKuUJHmDKsDwc1SWQNGAgqPVkofD6rK8i1g",
+     "createdAt": "2026-12-07T06:52:02.000Z",
+     "mint": "13KvvXbxE6xgXYXgVwxCg1Qr4ZD5j2PJWAcH5g4F4Fge",
+     "bondingCurve": "7WyBpwVRzwKk4bCvQaviGfxcsugcRKSS3rcUupuw1EJB"
+    },
+    {
+     "signature": "2K7mFRKqxA6oekZBGNFvMQucvqBAU1H1ugYCK1hx4oiDnSQr4iUHRMtZRe8rnhuR9XVFuaJjqMyPHczd4Cp15w6L",
+     "createdAt": "2026-12-07T02:19:41.000Z",
+     "mint": "4a2YPnVQNu9bBreKUTCJx5jE2is8hUH9s9mk3BSjpump",
+     "bondingCurve": "3byXwtEB7GNkNShQ2Tzxn4xBsP4ACgLZyPzfF6wUq5uz"
+    },
+    {
+     "signature": "2fmLgXv5Gaovvq8FVwHFvRszGhd4mx33LpfSVk5Ywti8CM213JaDTadP3xCy2yAAnSF6d4anE6mqYB3hzToe526Q",
+     "createdAt": "2026-12-07T01:23:35.000Z",
+     "mint": "85ThFkgSC9PtSCgQKiGmqtsfZrx8ZfztUBELU2Zpua2X",
+     "bondingCurve": "DcwQ5Zf3ES9wHg5Gik1j24tyGmTdgSoiWuxU7AAD3XBd"
+    },
+    {
+     "signature": "5xdG94Knm16GnMdXFeU4nQpBpbNxEBwHKri5pvEhVi9JsN62YYsuLqvE27aQVLtEhYZbGequkwYhUTMF4wUcmpwz",
+     "createdAt": "2026-12-07T13:26:55.000Z",
+     "mint": "Aicq2m2M1eYP3DssBmwiN4qqB9oeNqYWnhtMaz2vpump",
+     "bondingCurve": "F3VsYiMgJyvoy16CgsQshCAznh2zhEx3URqJdk1WhW7L"
+    },
+    {
+     "signature": "xtwR682xFMyUJ7XabHPPyXR7pKve4DtVqJwfhRGsY7gSktsgc78L2Sr98FpQCuW842cs3Pu1DzE4kkDDTnLWmVZ",
+     "createdAt": "2026-12-07T00:13:48.000Z",
+     "mint": "9tZyFxiAf4q4m9eG8cvZffSL5YVkSDGtKSjJyqFDGXyV",
+     "bondingCurve": "GUioQZt6cGUxQe7XKM2K523zSa82fm7t1aU7kTmFRtBk"
+    },
+    {
+     "signature": "5YppRpC6X9BfgWDuWVTbomgLwSHJDxx7Hppsrj8WSyB3g3ca2SixXLaB5XADT5t7YXxQRazhf9ro7ATbSeWLMZZT",
+     "createdAt": "2026-12-07T09:48:52.000Z",
+     "mint": "46mu5BsrJpWfe73AiMiQ1ZjNabhCZhYu98jg9PWQpump",
+     "bondingCurve": "4FgAtcQ5rk9meJFtBWu5ErD2DuHsemzyyh1CQi26WMdu"
+    },
+    {
+     "signature": "2gAXRRvvq2vbm59fjpZ7dYbLi6L3QuqURM8u6c23S7d8JXZ3sLfejiWAzwHrE3Fhg1ZLm35naiChfcfAHwErGxdZ",
+     "createdAt": "2026-12-07T05:36:47.000Z",
+     "mint": "Fj3sWSTerNoNBdD5RDhBAKaGMhwJdWY4Lj7bQpDspump",
+     "bondingCurve": "CF7VBNtvPrwsZfKkNPhDLE8V8GTbEcZ1MKh7SgfvytQc"
+    },
+    {
+     "signature": "3Lj4LpX4C3W4zJKCCkb2r4nD6Vj2yLacu5jrpqAGLE5Z9oiXkn8iusCcJA9xaVcnwSpbrNsoSLkgduqWDpUXsxux",
+     "createdAt": "2026-12-07T10:08:32.000Z",
+     "mint": "DAFa5twi54eBe3eJ6UTmrd8jqgcjJM1XJLP4BcPwpump",
+     "bondingCurve": "HqSBSQMfRioSmPrUug8PVp2y4AGR8rU8Nt2g4ubf7vhm"
+    },
+    {
+     "signature": "5gzkH3bFAGpyVzcnsh3eHxkp2uL4WzVuMAiCurEkVJGEAQRpzpeUGsQscDSam7wh283uW6rBqMj95CMPJfvbETmX",
+     "createdAt": "2026-12-07T04:30:16.000Z",
+     "mint": "28YyjLq5UigriyHoQYbw23YBqbrkUmaULurVXqLmpump",
+     "bondingCurve": "AS3ugzuHmyAg4Z4xRB59osxgd6piNbciQbQZvzvEuxib"
+    },
+    {
+     "signature": "3UCSKJaMoJjGAQszT3tLHow3iTHYrCz1mKsokFYAHbZFHYYab7sV733pX2zprLoGdV5cyZZ62hhsXAxwPBqGZ5mA",
+     "createdAt": "2026-12-07T02:52:23.000Z",
+     "mint": "BS9oMCweL6H1nu5YAtmTWtCsDRUkKKV3Xnmzm7JGpump",
+     "bondingCurve": "CoaHQ9trJxNhCgD5DPCZvBHgZaEtvCUw4jf5PDaer9Pm"
+    },
+    {
+     "signature": "XLuJxheyR2HV5w6bocsQfqLTvsQ4RiAcaPy4LGncKNg5ZHmQ5uGbBKDSb8BWE2d38LmfQvcA5sw8FndFmWsc6WB",
+     "createdAt": "2026-12-06T17:17:50.000Z",
+     "mint": "CDpVUe7kjhtcxdB1iTP3LKRwUZb27UD47LhxvKuepump",
+     "bondingCurve": "8vtSQaAduptygB8TVveLjZRei4Sx7cZJBiYQdK6zh8Tx"
+    },
+    {
+     "signature": "64WtW1qozonfjsqAPdL8WyjDjqp7sqrcZHrzDPVsCJKFvsL228ymfcGqYXg666KLLDdyLVeeBKcbCYzrYDcfUYtj",
+     "createdAt": "2026-12-07T01:43:17.000Z",
+     "mint": "3uKhRgSegTsPpx2onCyidTMkhHAwcvJ2MYNdCEmGpump",
+     "bondingCurve": "2Q31fPjKHe62HdEYgBqoSaxRoBEssN6rH7kB2ZSpHE6L"
+    },
+    {
+     "signature": "4wbfQh43abZRbeD6FM8riZ2yqxmZnvvsULgsPbjCZUVXCcPRQVheU8Arb4FBvzdrAgiTUWwGJamAs1iKvbH1YuNW",
+     "createdAt": "2026-12-06T18:09:45.000Z",
+     "mint": "6QvMS1MvyPWgLYwArJSBz1R9NbURN5CoV41eD4hvpump",
+     "bondingCurve": "24Jz8kRBjdez6gfUo3PzwE4ndhSBWjH5FFAvqPUhVEnN"
+    },
+    {
+     "signature": "qJGnHbQHgfvwpK1rSYtUXUYKTozgpjBZLFvZv5aAy27Fankedn5XEEv5bgqH6pUapn8sxYRZuKpJLSu57RaWxAr",
+     "createdAt": "2026-12-07T10:52:51.000Z",
+     "mint": "6prPgUhndfwQZ9XVkkaNRz1bLjCU2m443Zuvg2drpump",
+     "bondingCurve": "9CsWfTJSQ4CroPtWGDutwVYkT3Gs8nKt4iViJhcojZ7p"
+    },
+    {
+     "signature": "3Z7FMLPL86otL9a4F9urpomgi9GV9aYhT6hXtZzTjsjU8FZCQuBRtxXfi4FfeuJ5aLV85xbLRYDyC8kYxTxiXCuP",
+     "createdAt": "2026-12-07T05:35:36.000Z",
+     "mint": "2bpvJ49ZrxCeSbeCjs8KmvJZNznfSz4HRHtuB4Jgpump",
+     "bondingCurve": "CeoaE4HVzcsksVdvkzE4Pp7oJmNJzXrVD22VyHrgoAB3"
+    },
+    {
+     "signature": "5ubMwtQfeRoghNyRc1at4BUuFF5X2hFgYJZKN3ZqxNNCknntkWMgkmC9hNQ5QoKVAJTpbuSg6A35gECFamgfe8PE",
+     "createdAt": "2026-12-07T03:57:43.000Z",
+     "mint": "FgMcGyanbQqg44XPXDNy9j6e584gRciB76m6HYB6pump",
+     "bondingCurve": "HUDY9gHnzZWYXG5NQBsZb1dk8JC5sZKA2xf1qQjkbuqn"
+    },
+    {
+     "signature": "dEd2SeeiWsrjvDdnwFkuyT1b3XNW7AKVPyBSvATbNfVGHLfd2rzScisqxyjBibNriuFqE4C4HtCa9NkfpJqVkQ9",
+     "createdAt": "2026-12-07T07:08:30.000Z",
+     "mint": "FfQ2FXzZ3kgV9SucijXBUjgAbwYGoqxRTwK54nULpump",
+     "bondingCurve": "Bky3z47P4GaJvmyRZ8mYmxS545d9C5tNEdNz6cg9V1Wd"
+    },
+    {
+     "signature": "5wHdbMkyR4ge5RgWJp6M5zTdpc9msjr9TUWSRPWXVYReLkMURDVCTXE2mzKnKfHonkhC442XGdLPWgN1t2onqzvj",
+     "createdAt": "2026-12-06T16:52:52.000Z",
+     "mint": "5tyz2jbC5MavtW7DUATgdHFXcVevQJ72XxUCkKMipump",
+     "bondingCurve": "jQ7VnmtQSvQ79yfudVsR56nQPF4TvHG7WBRAGbDsivc"
+    },
+    {
+     "signature": "3av8CjTnCRFpjFfNZuudUXQJYYcadSb4R981v4W4roKMEW3Pa4m2xzGpGRTU1cDzj38SvbYPdJcM594mpJQRTVsS",
+     "createdAt": "2026-12-06T18:41:42.000Z",
+     "mint": "3VLtAyYVYheDxzWo1q4dCYnCQhap1d8p35wsnGDVz5ei",
+     "bondingCurve": "FpC5z7tFPsMTa6nqpeDyf6iynYXQZ2f8sQBvYkPytscf"
+    },
+    {
+     "signature": "5eK4v6ESMGnsLACiZv3S3kk5PAj8ZGTHwa2UcS4t9xbRz8tCtCR2XZyLfcLaSnpfU48ykKhtifTx4fRjJSuuDkoi",
+     "createdAt": "2026-12-06T16:06:18.000Z",
+     "mint": "9cwLWUTzGiJv1giqdsxoTo3sSWbFqjrivsTsW8bopump",
+     "bondingCurve": "ECj3aRbd1bimuLiz2ttLVLt4s5fYAS9gzWyczn2vGwkn"
+    },
+    {
+     "signature": "4ERrNRuUaF1fJh9h9Dexpw4mEK22a4Qp3r1ZyAdnJJQDL9Eepa2cewBuvKuScgpn1w2Khjsx1Z7UdpJ2ARsZx8pC",
+     "createdAt": "2026-12-07T03:58:08.000Z",
+     "mint": "8XagQ3etogFZt6vkmnS7A2d9FV7JeMeZEPFkYzHFpump",
+     "bondingCurve": "2cP1iZ8eCA1pxmpyWC9TAxuppA3RiQYsuRQHZ7C2hpZ4"
+    },
+    {
+     "signature": "3AMfTak6FbcsE4vMeUZLXwgJh2i2Qsr1u4Hq68aJQaww2P5fGEtDncr9vHg3mDFLLaSDejzZfoiBoq8YTCyPX16G",
+     "createdAt": "2026-12-06T21:34:23.000Z",
+     "mint": "AsDQAPJo1RqbzQNQnGoFuoJWC1MLU2K8PPmfyeGrpump",
+     "bondingCurve": "DkLrGGpLzzhRgMUfVXB2e6qqhtfa7ZpoBf8a2fPE8BkB"
+    },
+    {
+     "signature": "KwPHvWDdRDbFn1ycZMtZbtk5HcLmy1kgbqyuyBTi8cXgwzWNqUCQ569Fsp5jer3dFL2EhHBJhKRKD2WZj7PnN7L",
+     "createdAt": "2026-12-06T15:27:26.000Z",
+     "mint": "ufdjRuCDA1HEsnxf9Pp1LnamN5gRyTnKHrjbNTapump",
+     "bondingCurve": "FgqmBJFPQadCTXtLgsLYVQvBtA28iRNzVHW2FHxkwFfS"
+    },
+    {
+     "signature": "2bGhzCSeLAC8TfSdYc19iLaN6PeBnq653QvyatqkegYbL6ryPiqsv9t2uojoDSABTBB5i4y2fEUaNbqJoZceWA5e",
+     "createdAt": "2026-12-06T20:25:06.000Z",
+     "mint": "3FLSdujn3bDGEYweC6kvtvScfaJdt68xZJcnag44pump",
+     "bondingCurve": "BdiCoVBzdkMHj79qCvTup9368nSJ1g32Ah3CBoi2EoXV"
+    },
+    {
+     "signature": "4KFP3SxSBCy39bNHj8u1Z7bc59RtJPmTv7QbQbaQyJsuctzQHhTiDvyewNgi74QtZdzp5fWdfft6PgcQATKbYfVb",
+     "createdAt": "2026-12-07T02:10:40.000Z",
+     "mint": "Bp51qWuCH65PKQh6hw1EjGbahgBg1pSDPrBJE7TXpump",
+     "bondingCurve": "8MXM7P5VWpxcmiRkeytxv4Yt9Rfmw3bMXWvohruPDTVt"
+    },
+    {
+     "signature": "oTsZzwv5oU5ach8YDnM1D5S1zQukXJS3Yrq7v5ucK7WwWZzYD2quuzPwjrUjKJerJXtc5FRAjWoQCWZafhf6vVU",
+     "createdAt": "2026-12-06T17:39:42.000Z",
+     "mint": "4u1WTxQGtVcMRw3idQcYn3tjQ9Z8ZRvwkjAoyBePpump",
+     "bondingCurve": "6gfd9nNEtn1xgMT7dck5Sm12fyFLbA4bz6nMb3mkq73S"
+    },
+    {
+     "signature": "34Cq8F32HJ6CfrHJBEtpuHfMsC8a6GqdW9Nz8VBgogwEFALBLzXNxrYLg8Bx1LrgcYBC2GmLusV5uxBpq9cZpRGE",
+     "createdAt": "2026-12-06T19:15:27.000Z",
+     "mint": "A8ZQBnGMpthkLw9GQR7ds6PCUcjA7sGvNSK3kKTbpump",
+     "bondingCurve": "yr8tGie59GEkUjcukYrekuJsUjxWnfJX8Vs7fkkjtoW"
+    },
+    {
+     "signature": "4qT8nFcjrqPiDktyAtY2rKZyWkpBHVB9aZyJ2RcGZwRHJkWXmEvKLxwbSPm2a9d4hhXHaZcNmJuzuiAWH8uVVu2Y",
+     "createdAt": "2026-12-06T14:00:29.000Z",
+     "mint": "5MTbF2LHmFYLEEgWzckgwREDiD2VPcshmpGzcSXppump",
+     "bondingCurve": "5ZMLycUUhNfYSFDH1TgrJjbeXk7FwtznnPA3oHS5WqEL"
+    },
+    {
+     "signature": "3Q9DYSXv6sg1yGfYN8x8ikU4ug4eztUU1PzybVmLvzZG1JkfpcxRtKr7iTfcc1mioJh5NPCGQQGci2M31XgnwPSn",
+     "createdAt": "2026-12-06T23:47:43.000Z",
+     "mint": "3tUqfAXdmUUZ1BW6P4CyrEzuWzUa41yHr6cNP4Nr9Z1U",
+     "bondingCurve": "559oM9JhPBicZFnCqu6ziN5UVBa1JCVPr93Zq4J5o4tX"
+    },
+    {
+     "signature": "qzA1qrRC1AyKTeVPciXDt2Pb9hZ1QeGioPhbc4Tc1kMZ8iHJ4gBdcry2z7H6iokLXkeHddhYS2XuSJwru8dV41W",
+     "createdAt": "2026-12-06T14:47:40.000Z",
+     "mint": "5wRLK2qwv9UhETbz1tSKXAQTqKWiYNBYEERhDuSrpump",
+     "bondingCurve": "KzEyGzTnKEn2w85kjPBJC5YvXnBCtGNRPAwTv6GBHNg"
+    },
+    {
+     "signature": "zHq4ptEYnTxNUWwHXA8WNAKd5Vk6m4gzNaYY37qnFbb1KiAjFQFPPYfjNmx2YTCejx2x9gfRpvtxbHU6NrKYUXK",
+     "createdAt": "2026-12-07T11:56:08.000Z",
+     "mint": "DhrjttfWgkgTiPHbnDKAPBFFLz9tVHm3j55T1gg7pump",
+     "bondingCurve": "38tEfurTc4bi6iD54ETeBrSHbai6kTMophPEdPzVYCik"
+    },
+    {
+     "signature": "4FhveFgQjbUnaFCHkRt5Phr3oZ6rDtZdqnDB3ZoN1nvggnryVbPeMeMQt77tXnicKx5u222M4bcEvpL8QmoWZzE4",
+     "createdAt": "2026-12-06T21:55:58.000Z",
+     "mint": "9tynsVRWaYNFDKB3MK4TuMhXMUXwj1DGTp6Rndcopump",
+     "bondingCurve": "FapfZoo4vpn3eww4tpoKwa7VHHFn2brbVqoEVWDTZiMn"
+    },
+    {
+     "signature": "hxaAYnLgZ25qnqwwSTf24Y8nnV5ANCGoxyCnxr2Uj2ZNuPrhRQWgXntamWFYCJErweAa4aN7P9QTDRDM9mUzcmC",
+     "createdAt": "2026-12-06T19:53:24.000Z",
+     "mint": "565ABkX56fb3aofVyUmKzs3YExG1eAgppwqXKGBRpump",
+     "bondingCurve": "5CtgKH1kAjVVpUHivqErm1JjgCChaHwpFpaik6fz6SK1"
+    },
+    {
+     "signature": "2CMTdo2CWSGu9NZZTS3hySgkxW32jtEnSuxDP8N81kWyDjuEYmra3Jzq5MA6KcLFrQD1sk62FuqpxjwNeFWzcd94",
+     "createdAt": "2026-12-07T10:03:04.000Z",
+     "mint": "EA6HJ2D2yn7oXpRUM2X27Eb9Urx1KtCVWTKWvT58pump",
+     "bondingCurve": "6HxBML8WYxar4WVBX7441FngM9WhrdVENnXzX6CjAZsM"
+    },
+    {
+     "signature": "63xX31b7fDJ7evCTer84F1uFHU4vJv8ireriBQkxmNMrEFP6G6n3mJEX4BJNGEJNNhbgh37Kgy1dpEiGygC8SMYy",
+     "createdAt": "2026-12-06T16:39:01.000Z",
+     "mint": "Ad4cBbHMgmoicdAx8MtCU65XiFaUuqVTHUnudKMhpump",
+     "bondingCurve": "3dVXWsUJsH6kHQCn1WETeysVW4ahEiT379P6BreMcbjY"
+    },
+    {
+     "signature": "5y6XJjRHZbMBxe6yYRrJJWyxg3LkKkFRAuz7SCJakUa5qpiNmBaT8GXcrym3HXdcPzNudwHcmkKHC4UUugKtoZAa",
+     "createdAt": "2026-12-06T19:19:45.000Z",
+     "mint": "4myZbUg5yLgijkwiv8PTjcHioYwgC5Bq752smY4Fpump",
+     "bondingCurve": "2err95id97w6fP2MFdQkaasw6DnGyoZczPt3je4g4iZZ"
+    },
+    {
+     "signature": "5HoBkEUTQdVm5sE7FbSuF1CFUm3gKwS3PBKULLf9yNjSagffMcqA1yoJqJqbZ7WsNBCC3uXENiq3hEWqSiXtcBoK",
+     "createdAt": "2026-12-07T09:41:24.000Z",
+     "mint": "4gyVkeWr9Z13cakueWjJNfD9FMagr2rBarEzMYSRpump",
+     "bondingCurve": "6f4pdohsLSLkmxREoTGs2y9RALtRC74ytBfQtRQJ2uC4"
+    },
+    {
+     "signature": "2vMSm8LB5WamcQpfZANxphyS9CvUsSJ4aZbN4yb6aj9N6E7zAetAwo39bTUuo627SuPBjM5Y131XWbnTqYCDRt8f",
+     "createdAt": "2026-12-06T21:24:55.000Z",
+     "mint": "3dTk41d69Z7NUBiKTNhdvcaDDaBdtPxChfnfQHM4pump",
+     "bondingCurve": "8TUvyqWG1QnquCqo8YkRbgvM6c8cDtsohv8LAB8RHAnT"
+    },
+    {
+     "signature": "31kEBT7vSJd3ScAiKh6eLWoGYZPPGULB8RcceRrcV1fouQLyHtBAT8cmg1BB7CNFkwsztdNZn6fb3pGon6GKtneX",
+     "createdAt": "2026-12-06T13:38:31.000Z",
+     "mint": "Erj7eMxJ8UVQK4PttAb9XN4DzpZULn3kBvDpN9tVpump",
+     "bondingCurve": "AkLVHj5XmUpUYtpkogbjrbboCDk8FoU2h1SnpuQvTLeB"
+    },
+    {
+     "signature": "23nqXqxjTVNFPsWvj5GXN7QHdeHcPPRvhzNRGwxudeMjgDYniDiLrpzdRMW3ScVBF5FdyfGK3CNsDSVyKMHVhZsw",
+     "createdAt": "2026-12-06T23:43:53.000Z",
+     "mint": "Aw8A2fDJ4v8M8b9dUbnyukneThTSGFtE9hQN6mhz1mXP",
+     "bondingCurve": "7Sy6Y3LnyNh6uphtjQULyGELuNvo34ZihtjqpU2z3Yy"
+    },
+    {
+     "signature": "54eWoRaHhE7UtKxHCvswvwKuHMu4QX2CFdyUKJhDvaLcVodzTpRBioBf8NzFfbR3GeizpPRvRxu7URiYrfEmvgFv",
+     "createdAt": "2026-12-06T15:12:03.000Z",
+     "mint": "AkdUNfkj9nXx6onp3SY6zdcXJc1EZNx8E8FgANULd8yX",
+     "bondingCurve": "89EWDCmo6U9xFW8iVbJjCYhut1oTDacG7wrir6Nh1QfK"
+    }
+   ]
+  },
+  {
+   "meta": {
+    "ageDays": 7,
+    "windowStart": "2026-11-30T13:56:22.000Z",
+    "windowEnd": "2026-12-01T13:56:22.000Z",
+    "populationN": 43117,
+    "failedTx": 2905,
+    "drawn": 100,
+    "seed": 7001,
+    "observedAt": "2026-12-08T13:56:22.000Z",
+    "source": "Solana RPC (mainnet-beta): getSignaturesForAddress frame on the pump.fun mint authority + getTransaction (Create)"
+   },
+   "rows": [
+    {
+     "signature": "3SiB8QuqsmCN3TxAZkgj3rqXtwXpRdurteRm2exDApizkkzdgydyTuiXDimVqBm9NoCmeW6hFzp5fXVKMkbma9P2",
+     "createdAt": "2026-11-30T14:45:52.000Z",
+     "mint": "BgzAYV3SZttSskMcJu3z4tDNgnsJSjQLt8mXzDjxfQRR",
+     "bondingCurve": "Cuzh3AWXw33TqgTrDs2ASsLwgYHGPnUVuvqd7sihDqh1"
+    },
+    {
+     "signature": "5aXWLEG7yR3tX7anxfCDYFLevaYFBQCZ1erb3y67UaCjSnbg64QF5VLzJij1FHHtYYjGnW4CXakRPGxrHz4S1hWY",
+     "createdAt": "2026-12-01T12:17:28.000Z",
+     "mint": "9adBkzzWjN1F6Md6FuT1sYMi8Lh6gwxRVBTmjYEzpump",
+     "bondingCurve": "99v2SoCCp5DDEy7xcFdTAiwo8dVjfEUJAHvjAUjJyRsB"
+    },
+    {
+     "signature": "5rg1mntFAB1E1qFuBiUBJu83UQxyaqmgDUmMSNZupFMDS5YMFe2EaAURwtuLs2SrYx2ojLQtHkHhwPi9jmXxjgfm",
+     "createdAt": "2026-12-01T02:11:18.000Z",
+     "mint": "Eb1KEY42Bij7bdCJ5Mj9wmV23ny4SjLTz5BbicKtpump",
+     "bondingCurve": "2n27L7R2AdzLLRhrJuXQa1RpJXBg36TWwmRr3qwiDv1z"
+    },
+    {
+     "signature": "4JqtGc2Zn4fxmZk2R7PKyQcjMhZ6UtWMxutRqvGhzCNiftcctcG9nKaYBBXDi8m7EZVjc9mCyxqyo9b6LeFqdAq",
+     "createdAt": "2026-11-30T23:57:15.000Z",
+     "mint": "BTgXbTG557qhKBZ6ieHpz4KM5i39jWZi8iZSgt9pump",
+     "bondingCurve": "A8aq16HARuk3UfzXtaoqjv8jr1GoguU2PbNxo9VnH2a7"
+    },
+    {
+     "signature": "2EEpVEeDTB2imFaYsKfuN2jcBZ1PqadN8Gg79o3vfcEJ3zGyVswNzbs2RrUVmofmZMzJuYY8W6Kxmfj8TBkWHfJk",
+     "createdAt": "2026-11-30T18:02:21.000Z",
+     "mint": "3Bn2AjMu2Zfjp916bnsNWGpMSNBFF3UNb6T9VJ4cpump",
+     "bondingCurve": "7MBucRbhmvYiDkjWtVWC72zVRHRn42ieB8iPRxBPDx8j"
+    },
+    {
+     "signature": "3BX65756SRfSUzZgNXoJTcokAEPZTiDeXoKJoF1xCTaouXTZJmt3xxkaWe3NbGzgfqsu6YERKU9QCkyhPMtf6qKe",
+     "createdAt": "2026-12-01T02:22:43.000Z",
+     "mint": "2Un5typ3XnYyKyAJntnRXQHxaSCFooVdudbFzcxcvP8A",
+     "bondingCurve": "3u98SkgaWjTvKawRuA1fTpuLhaH7NDRFEeWFCJ26v6Uh"
+    },
+    {
+     "signature": "4NyWmQHsaAbg4aCrcLU8WAKiSspjWRDDYQBUBLtcSXbWBHDggFJdXouEzhchxsDAf6axMPbaMkFWfBamR6Mh137g",
+     "createdAt": "2026-11-30T19:59:32.000Z",
+     "mint": "DqkHLksM34y7HjxANUs2VdYHD6gHLbYErwqKepeXpump",
+     "bondingCurve": "ARLK8MeVCev2rNdkc8xtpZiHnsfMh6fzUhxqGmTVmQX7"
+    },
+    {
+     "signature": "4PhpzE7x1HcjeGoTHeBePeEUFSc4QAKfe9nrrKRCEtAFjUBcP5EDjFxNRYE2JFuueZszBH8iaQHdJAa4AbqYfRtx",
+     "createdAt": "2026-11-30T20:41:51.000Z",
+     "mint": "2uDDbKc3QsHSECbgn2zQs9a1abTAiaSuFKT9F3LMpump",
+     "bondingCurve": "2EYTjqW43R7ZVJdsEb2FcL56Q7CHUW2xMNmjb3kzRtdX"
+    },
+    {
+     "signature": "4YvcJg5RiTvQeQKkvDhkqZSeLseC8EYBw8KAzdEJMte63bwxRmyRicZaeufrz5QsTxXM3zkyZ8Ao5gyVQeqhwKDL",
+     "createdAt": "2026-12-01T01:35:46.000Z",
+     "mint": "2SiBzEATv9dLi1uCiQxYAfo2yH1iJM4AtCm7dcrTjr3Q",
+     "bondingCurve": "2GxvaNs1wC4qjjYheKsbS6bYd2Qa67rnEM3r4o8V9rSY"
+    },
+    {
+     "signature": "5PqfWwvPZa1Xx2SjNSMQ1LsAoqCSLXusDGwGf8wUAhSuyrjeR7FEtpaNZZTqgM2Eed2TiVjncUKq74y99WWG9FBv",
+     "createdAt": "2026-12-01T13:34:51.000Z",
+     "mint": "57eMjTJfgWVsscBjDokavA2g6c4n3wZTFGK3xPHopump",
+     "bondingCurve": "EGaENwk7dv1CqTUDz3pVWJ7xLnGZioq21bD5S8uke2JX"
+    },
+    {
+     "signature": "4WvUfkHWuhKu5ZYWvjpsBePranHGbbGsUuvhRJCpLaUQrcjGd1axi1aKpPC3XAL6i6YuC4Yjc8HmPr1F1uWQSsRR",
+     "createdAt": "2026-11-30T22:13:36.000Z",
+     "mint": "FLajUjX5NUQ4XRMBmSt2gjiUSiZRuS3LRY3KSkonpump",
+     "bondingCurve": "5QiHNAKjXVPsUULsCdK5hcnJr2PKfLGmsdRL5RnWpbUL"
+    },
+    {
+     "signature": "4J6NtaeEG2Z22mkLiyWLkd6KWRUHcJw6CvHSuwdiZbkbZoHaNmLeYEvXxWv8Ddj6KKyMx1BD5nJhiUdhYtePyM48",
+     "createdAt": "2026-12-01T01:59:59.000Z",
+     "mint": "C8vWGh8ByazoxJeNfcYdGGF41DhUX7mrToajm4Cdpump",
+     "bondingCurve": "8z9c7dWSFQCEY2uzCUEH3zNEFD4ZgnoLothdVMpyEcvT"
+    },
+    {
+     "signature": "5EdaUGjhtAALH3PpqpoTh9U8LyAAHq38CfZWJyt57j4sF6uVeTAmjhM5MJacZKTTp7KK3TcxexKbZncBqUs1buLV",
+     "createdAt": "2026-11-30T19:46:06.000Z",
+     "mint": "Cev98RKfGTC9h5Lmmhg3J4ZUboGhWHQgvY2JNsHbpump",
+     "bondingCurve": "9LTnFeSXJTrbDMkxXEUiiDR43W3a8nFTaQzKN9NjwaDQ"
+    },
+    {
+     "signature": "2hfc6qN7wjU1AWCPU7u6mND4Yq3enxuJKiJTLowjGEuZBnevdb7n3fu1roJEaJByMxJrkW8QAznJbUrAGdQ3x9Fg",
+     "createdAt": "2026-12-01T10:26:24.000Z",
+     "mint": "CoUjrZz8C9i4zvVQAus5zaf6JzMAQNWVCoGYFCUxpump",
+     "bondingCurve": "813a1XeUVZCnK99zEnadDCgYVxUdxhbVV1PT3T5Cpb7P"
+    },
+    {
+     "signature": "5juTG1QfPYb1aWgCiogEX2ZcUtpgUgKhS45GD2B26gfvznTCdRiryKRpe4jiU6B7Gps7DW3pBNXpSjJ4aZwnVD4z",
+     "createdAt": "2026-12-01T08:33:33.000Z",
+     "mint": "67E6YAgTkxH8ivEamNZMdH19LpW1zovBVZ5rfwP5pump",
+     "bondingCurve": "9LqP6G2s3ScKAKtPnF5BZfsDNG2KZYPPrqYXLqsXgrmJ"
+    },
+    {
+     "signature": "5rGgnMEKnDWSS9nZEjzN9SEmrRkLtMW7pEcKQjST2GN9f1eq3apWGqCuxYzYnw3YqeA73T9NsGGsycrEFGrJKLTx",
+     "createdAt": "2026-11-30T17:18:33.000Z",
+     "mint": "9YgqtJJBPKLYQDfTTEqqkTGCbtFQKZDm6jnZvacMonBe",
+     "bondingCurve": "7YDtiM6eJtiFA9uU4RRUkrtAurfxrfxjwQXHJTxCRDxq"
+    },
+    {
+     "signature": "47cTo8fsoeWjyDQMrm5vdEzhB2ms8nUVEc6A1YuK7r9rvELTsgtS4RWStrG4R3rLiQ2yhVVwgzpWpCnXDcFb6k3X",
+     "createdAt": "2026-12-01T00:43:06.000Z",
+     "mint": "835wjMjM4ACm8wMN8uDu66LYbNSCx8gv6JES1Lfxpump",
+     "bondingCurve": "Buc6TuHP1XMoQDtnv3ncTod3A5g279BPcTDvaVBzUc7B"
+    },
+    {
+     "signature": "2DWThG9tJDZzee2t227yPd9zDyuw9aWYVDzuV3wUj1rmKFdiWMMAazVt58XfzNifGxH5RixVwTqKADYFSf19BBaR",
+     "createdAt": "2026-11-30T23:43:37.000Z",
+     "mint": "9Jiwjq65TRjodjh3mTCnYGDLNoxA2rDdtY79nBJmpump",
+     "bondingCurve": "DQJ9ctzjv3zwpgZKCk2Xbj5DJtYzbkUe295nvP4gKtWm"
+    },
+    {
+     "signature": "2f89vZxSuGC7Fuj7KoyTsrNvk7AG8qz6pdCdaTnodoH4BKSJoVeiZHfngzGLuB2NtgxouEuttvhp3PmwUaXEMRYm",
+     "createdAt": "2026-11-30T18:43:41.000Z",
+     "mint": "FZEArFCsXf2x6eZM3R3rbka8YgP8nfktWsTrNT2gpump",
+     "bondingCurve": "6DMgirTBQ3FN5EJ7XeG7tnWofKiqL2UtoKx7pCjTqTa1"
+    },
+    {
+     "signature": "5wFk2EkTKPrKeMziaFJAkmTDNxhdXEKN6pbJDnqav1iUARwjSQd2htF7Rg7DAYKww8ADznEn9qx4Tgmk5V4G4LK6",
+     "createdAt": "2026-11-30T21:19:10.000Z",
+     "mint": "Gt2m6tEB8bUJkfdyRt5KMxMS6t7FkifKJGSeJLv3pump",
+     "bondingCurve": "DsXWfN4CTDvFpctCfESKhEP2cBwitHo4uZ6mYgKePQK1"
+    },
+    {
+     "signature": "8bnZfUaBSaVEV21ohKbJJpmAhhvfPdxwxYLvD3PT2eTFRvecRfmgzZT4xSFoR3qLPJ382D7rpcRvRkK3aakAJMk",
+     "createdAt": "2026-12-01T07:38:55.000Z",
+     "mint": "6YJdvBzBdNeqLixYtnLTN1cpHQ7owhvH3nJBaU31pump",
+     "bondingCurve": "3aRmt2aYtZg4RzdnRevXQFptSfQ6uqHBQ1ZdNFUbx4zM"
+    },
+    {
+     "signature": "5F4pomEhuWcY5NrQZ7TYgXoyyn9956McrFD1YWzL23vT4Co5kGs21BSuXPA2AJGhGgtga82RAvVKoMCY7H9qhY7J",
+     "createdAt": "2026-11-30T23:14:33.000Z",
+     "mint": "BbEAGTKp2mGqmCwTfEhVqKKhaJMuLofhNnaHGeS8pump",
+     "bondingCurve": "BwGvDsPPuvvyjH69iuKodx2XKqTSfkuznB4Ahn8gFgPB"
+    },
+    {
+     "signature": "2BTvj9KAriDySL91EpbEga9GncCCZi3ASZLyLo3RS2wtSSf4qmBdkAc87JQWFa42S87ESNYmgdBTZ2kSLMdMeg3B",
+     "createdAt": "2026-12-01T10:08:48.000Z",
+     "mint": "AmZKwCSTZ5sDk5fggbBERzcjmamZedAJ8xq3nJpvWPLD",
+     "bondingCurve": "54ubFCjYZxsf2nHEGVLhgCAJF2YrXuRgTTJDs7gBirkf"
+    },
+    {
+     "signature": "4bafEJxBAVHtZFkPzKGWzvqrFnPAgRaPBwQvXs7FkwVfFmgN5zYwyUEEfhLTdduJbfmSaxyvxaf6CbgdHQaqWJk1",
+     "createdAt": "2026-12-01T00:33:40.000Z",
+     "mint": "AdG4c2cYZuVNKyGfTx3hNBy5CXYaFi6fjivVAWdbpump",
+     "bondingCurve": "kBBHEpKv6VXVB2zKEVL4Mz17PAeeTX5jBXFvmvp3php"
+    },
+    {
+     "signature": "4a1zpJgWWpxwV9xv96mJcDcxS6HjR7t8hffDaDcV33wRz73SV8PWyGz82d6eB13sU7km6nwB44Q8SKfqmBiwkprX",
+     "createdAt": "2026-12-01T02:56:36.000Z",
+     "mint": "GyJD5FmsjETuBkhqjb7oTyr26tBywDJ6EAzS7UnFpump",
+     "bondingCurve": "E5rwaSvRa8p2yTEFpCoHie3pxFLSKKH7LBP4kBeNzY5Z"
+    },
+    {
+     "signature": "2SR9qxqcGVsqw3doQWvbCUdzeURF1wTVk6p1LBTGZ6VbdzMtHTZmsqHGEWxHgB3jkn8yAXwqpeQqpaS6H5oqH7JJ",
+     "createdAt": "2026-12-01T05:05:10.000Z",
+     "mint": "HqdnVJcsmHPRvkJFd7QtsdPWDYDtwf1txGpfvcmxpump",
+     "bondingCurve": "Gy11DFjv65BFERLMuFCVuPjkAZWmbmuA28GnLc7opxhu"
+    },
+    {
+     "signature": "2xQXQ5umNm23nZd8wpTcfYyw2A3LAj7VvzUWCGQTj6zrEBsFpEfwMiDXsXCUguRm64myf6a16RTQQeCU64QSAcC8",
+     "createdAt": "2026-12-01T02:27:18.000Z",
+     "mint": "FhkMfzEELpyouG3rSVpcApQRFErmCy9qPjYqAGXrpump",
+     "bondingCurve": "HRWA15F2P8o36KGNfYy99TVa87mbBJmxnsH8Azmo3BXV"
+    },
+    {
+     "signature": "ZPsVQRwhPJTce7xfE3XxTiUwYkKNzAvx8rbimohGCbtBhUCxx6VoMppCusFmXTxQMx7EPkb8RQM1PQt3VTHXhoK",
+     "createdAt": "2026-12-01T10:30:23.000Z",
+     "mint": "7jKBYwRXKhjwmnDCjDW6tC4fAgVuoZDb44wE4bDVCXdW",
+     "bondingCurve": "4g553R9bDPEhuHCzVNajWN6ZmH8fFEWVWXJAoQAKKybB"
+    },
+    {
+     "signature": "4nJYjz1a91ZRwYWpudT1rs1cUywBEcKGqK1uywHh2GBxhy6tPFF5KzHszwku6XzXt2BGdkYvdhSnREucBRvMqLx5",
+     "createdAt": "2026-11-30T18:46:15.000Z",
+     "mint": "BTbnMGFncRc4vxFZL5kq7F3Q15qpgMPmVvyqDWFGpump",
+     "bondingCurve": "DhnC3Koc8sW1bBz7fqfA5nuk1m6fLXGgh4W1vhMQrEJY"
+    },
+    {
+     "signature": "4qcDAthURg2PtvYMysguPbaajtLh78HauhYQ5HYGEY2Whz3HztbFi53SnNKnp4D3JNxKaBQSWcfDEdqe9Z4qfio9",
+     "createdAt": "2026-12-01T01:43:24.000Z",
+     "mint": "D5w5jiod4HQvg9H4ZWcmrz432w7apqnckJ4c7cnepump",
+     "bondingCurve": "C5hwPPUTpiJPSAp8Ed4cQzprU1QATZYX6zr2e8qGidQD"
+    },
+    {
+     "signature": "5W9GZQ5azy2YRY5QRHR2ZT5dzxKPCkZBAjukkux6MmHEkWBt3Hyg47dhRbU51MwBqvxCCS1tXHf2wRYycLa5c6ju",
+     "createdAt": "2026-11-30T17:58:34.000Z",
+     "mint": "GxvfkRgDU4xjYpBbq8DYZrX8ryopDqySjaFTvijvFQnm",
+     "bondingCurve": "HrRZQALBUwF4VkQoYZtX8RwFFVAxY2pm7JXbMa99fcDC"
+    },
+    {
+     "signature": "36opYWemWkXH75d34sCxwpsZSopZpDRNDMgCNYR9DZsjqy2w6vMfrXQ7Zhiz81FuZKMQ3ozXEVUon39j7W5VxQWT",
+     "createdAt": "2026-12-01T05:15:53.000Z",
+     "mint": "GfcBi5mQ43ibBmhrn2QGvMZG9bkubVBa9zB3if2npump",
+     "bondingCurve": "2gyBES5D1toE9ZQyxWnwRAwfVCTGRY6cX9xZp7FCwe4x"
+    },
+    {
+     "signature": "2yxTzpyExbYuJ8fNn8zDmht57PcniBZuBV3Fw6HPYCYijsYE1yZpsPAjgXPvfQWgypovPMRaaZRibCM2hF12Pbw9",
+     "createdAt": "2026-11-30T20:04:40.000Z",
+     "mint": "AT9x5jmTp2JpKwFgNX14kdrv8hHxQCoS63PoLReJpump",
+     "bondingCurve": "8H8Ui7rrZAtK54vUXGQEMNZhmP5LykSiFpo34P8dJEK6"
+    },
+    {
+     "signature": "2m6HKeFqTRsLpnBGCcNZVFiF4SVNv2xBYQy3wtXqF68dDxZkhxc6Up6FGQJLtLdubHpePWM4z1bxPC7ZZfaFZqrs",
+     "createdAt": "2026-12-01T12:56:41.000Z",
+     "mint": "ANtsTqYmDnPkZeLdqA2wcFyTaKmg7soZw3gk5yj1LyX3",
+     "bondingCurve": "5VGLkZaDBRcQ64Kk9Aa8DYygAeGjj5EjN8yTMLcQWwrq"
+    },
+    {
+     "signature": "4vGNzF7uD17a2YmrvCZYPWZ3LjeUkb227wTR7vxmoKtgjRKuYtjQv5X1vgZFP7KDGSmzyvY5X4xcekVvP6xi51Pw",
+     "createdAt": "2026-11-30T18:24:46.000Z",
+     "mint": "GkQ6mBcE8rpts5CshmoVDVXTo9Ew5JD24Gr7LTnFhMGm",
+     "bondingCurve": "UFUEQK22qqJJHjchzha67B3EMtN8V7FRVcVDXbcnSgt"
+    },
+    {
+     "signature": "5D4o8UbVYPncz2qjyrZMuZCRHEd9jQ2efVczu1YfUxxZ97Xf9Vv516LSq5tAc8bnDq5ounGmjEhyuxUKAnRef6Qa",
+     "createdAt": "2026-11-30T23:59:52.000Z",
+     "mint": "661pXgYBLgya7XEqP27jviSLUY2rfJ8DcFeyZ1M7pump",
+     "bondingCurve": "F7rNuFQVci4DRmzBbeYDmgubakR6GzdVeKBWxPngVTEt"
+    },
+    {
+     "signature": "5swS6FDkkVbBBvRqaMtrwkdmpDUVH7qKUPpteCsoZrT5BpPa76zXkjjkrwCpeGWRtQiiTYNL9bJHTagLQZ7DDFrF",
+     "createdAt": "2026-11-30T18:06:47.000Z",
+     "mint": "GCc3o2kkWGTBJsKrQ5h3WpMZYissqpiYMG5KvWZjpump",
+     "bondingCurve": "GPtRVMi8aV1tBAZ3AGzGJyJV4DxXG5gah7oNMz8jVnF9"
+    },
+    {
+     "signature": "27HPDzuSN4KbhnxRNHLEHjZWtD6ySkwF5ZbYUWf5TLq5YAMP1bpPwsd4SebBKXguZ1XjLt2LEeqo6r25X4XAzeq1",
+     "createdAt": "2026-12-01T12:59:01.000Z",
+     "mint": "51pwzxZwkt4e5TdywmHrWvS1a2LTnKXmGY1AsGvwNpTc",
+     "bondingCurve": "FR5vyQtoy9wpsghEUdTb7ZbSytm1DFZXnWeG5J5WQz2f"
+    },
+    {
+     "signature": "4yQknusbNsu97btnMgEYyrocEoq6y5LTSZpzsCxq3DjeZnxZH23Y52PB5nWkPNEkKeLz9izEWWWvuJWX3c93biPJ",
+     "createdAt": "2026-12-01T04:51:19.000Z",
+     "mint": "C9J1K2m3qSeHqLt5EcSBqeuuQ74zWQyh81GF2LGgpump",
+     "bondingCurve": "6VmurPiNH7ktdXuzV3D7Ga7iat4ycbQjowBqAiZsemEb"
+    },
+    {
+     "signature": "2nMsB58nxgv1sBe44ETcCwjrcvUMNxvsVPAa6oESEAZUvZMzQcP1PQSo6dAjCTEFswAY9o6ij4q8hckHBNqeNZMc",
+     "createdAt": "2026-11-30T22:13:21.000Z",
+     "mint": "4AY7mMLUzr7BhiUo6nYu7fuSLJbJHTB8pzjVpZaFpump",
+     "bondingCurve": "4QTK6E6WPxpeSY2QUSbdoUDkCojpDntphQkr7G6aoSXu"
+    },
+    {
+     "signature": "BmiVxdrgZToF6xZpUQoPnT4kJ6bRhDJeSNsT5t8rUnprmAeQXf7qyv274AvhVrvwegaMpmtkTfZZXMg6LeRiqcN",
+     "createdAt": "2026-12-01T08:24:01.000Z",
+     "mint": "9FYkgtA5nNMw2JvGHprxy18UDWqWTSG63N9Kc9aQpump",
+     "bondingCurve": "6dgJDQArmdHnbwGUy535vTzYMP9JCXiQHRhMXS2W55pd"
+    },
+    {
+     "signature": "ss5Gvf4GH1pkpQiPf4GgscA9DohMWoLL7vjxi69XjJaNqbrVqiu9vJM44R3iFuNf2X4AjU5yCXnwCQQwxuwTVQy",
+     "createdAt": "2026-11-30T17:06:09.000Z",
+     "mint": "61ghEYXuQzv77McKWhYcrajPg8YQdm3qqyFS5AW4pump",
+     "bondingCurve": "GNCxB2USwr6hc661XsMLCDjUaRCGDV4CydCBszkUbT1h"
+    },
+    {
+     "signature": "567yLVTsLQCtibZkaWs1rbB1PCfabvNNBMh7eSXeFiGvfXTZ3c5j5N5Xq27GhKA43zyGz9LK8AuVfuxrcQ6U3sH8",
+     "createdAt": "2026-12-01T02:28:37.000Z",
+     "mint": "DVcsRnV1Z13NY6BJFdP1UbCyMnvHGQPPb2dip35Apump",
+     "bondingCurve": "Hb6fEDE4rXTZAjYgTeicGWnp6MiHCgY2oasojP6opMei"
+    },
+    {
+     "signature": "XfJy1beeoidzF4QDUFNcSLh8abJSwnZ1zrman73LZ4dR26mQR7oX2bH1WK8Zxor29o5hNrNTa1HenXT3KtdGY44",
+     "createdAt": "2026-11-30T18:28:16.000Z",
+     "mint": "DQq5gE3x9TV6hWN2MHed2aWeEuHwb2vzyyA1dMqPpump",
+     "bondingCurve": "2pkQ5aFMjnREZBMZqBzNat8362WnDZ4GMsFMAjFyAmHS"
+    },
+    {
+     "signature": "2YzJeGHVGhXQViSNyxVjBV47GjX1DxoGM2eKfAtJC2t7mSeqxzLFZU5G9VxZvBryUd4UWTHeXGUpyjjP5uzWSHBf",
+     "createdAt": "2026-11-30T19:46:27.000Z",
+     "mint": "Gkih9xn9gqpxJz2pNBeAKg94GfMfmiCRzjCs95dtDvTd",
+     "bondingCurve": "5hQ6wSBFTgYe73Nyxgpvmi1iAysXCp3xWSMmwRnmA3DT"
+    },
+    {
+     "signature": "4ZoFNmP7AUJrGbKbLNtR5DuypJ1zhbnz69PUWJByTpXWFHUG26nKrNddhXUZhiKQciVYa9mTJ5Zr4BBgSzWsCaCs",
+     "createdAt": "2026-11-30T16:48:35.000Z",
+     "mint": "AekcpdKsx3ixWSXsYLAvc7AtLcEKkuDZ6kTCiPgBpump",
+     "bondingCurve": "BG6YnR6dMEgtd3WjYekmwN98PJN1LRKwCApYQLa3Soy3"
+    },
+    {
+     "signature": "3JgUbRU8V2YiDrn5wHe7kUNU7DvNxtv2qULn6gFhoZfBUFEZX9buoEoBW8UqY6ASGk6yQNBp1z7C16mzZg8mVgL5",
+     "createdAt": "2026-12-01T05:38:05.000Z",
+     "mint": "FX8LWSQGYEhdevHrR6s7qivsvziApkLXvAY7oMGEpump",
+     "bondingCurve": "EYE7SN86MuYunuRwy4TQvFdmh3iRJFMjKwfxL1N6L7yg"
+    },
+    {
+     "signature": "5pyfT9fQWaFTMUWrKQftQKeWv5DNf1yQTNJdtz87yc8uyTN36MW3GqVapnpEttUc1ywbxc87jLT9hMX84zuCJfTw",
+     "createdAt": "2026-11-30T19:38:28.000Z",
+     "mint": "AMuRGDqLLCFdiNMruYbuDDMKoc3Xvhf2NQLj5nGzpump",
+     "bondingCurve": "7r74mgb8iguPeWdsUzU6YbLtSrGM6zUbWG1mv6i1uGkJ"
+    },
+    {
+     "signature": "bGBQzY36nZxqsNAitLUSTBofAAxKAYXsCYdqZ5fXBA7T6ewEgg8vUcyCGpQ3Tygj7zQiJkKWVWcAdp9w2Ht2NLg",
+     "createdAt": "2026-11-30T17:48:13.000Z",
+     "mint": "GjhKqLxxN6yYUg5FSMUrPuxb7ZExKBzDAAfZPH9Vpump",
+     "bondingCurve": "BRCJEKRqE2BDuMumguvPdqHkFZHjo8DR15gwaMiYYruc"
+    },
+    {
+     "signature": "2n8Gzh2azAaMvpFhNaaKHuvu4u6SsDX4kbVDbzPqkeoAqAJrJ9XNyZ585nX6m4oDLPSTHDbk6SoLdw27CFTcVTsu",
+     "createdAt": "2026-11-30T18:09:34.000Z",
+     "mint": "GeqrARGBosmfJhiAivkczmatehcfVmdTZs77LBXopump",
+     "bondingCurve": "282rQgdoWsJTXhhHDzr75T4snE2UDDyre147UbM8gKoR"
+    },
+    {
+     "signature": "27Zj1Qvj4h2nBL4Jv5znmabcqa8aKwKuKiWnmEguaFNeZz3LUYgRHfYjJj6LKzeEUfg8bagmjMHF3Kay1tirUitC",
+     "createdAt": "2026-12-01T12:04:44.000Z",
+     "mint": "kKsYfzgNAPAy7y8WuD5KTaMyoP1hp5twXNxjHAbZx1v",
+     "bondingCurve": "9Y8VBxXjYcVsFdKD6oDJytbkTu4S7CagBL7HzL45gRLz"
+    },
+    {
+     "signature": "9q7mNpBXHsLyywo9hmYdagcu6pHFdbX3shFKSHcEEveBvmZos7bK6nxmBceAdZAwCW5MuUvTG14CMQyisxbGzF7",
+     "createdAt": "2026-12-01T00:53:21.000Z",
+     "mint": "7tyEjBnJu5AJLt3LmSfgHzLLFGFAZJCVNQS1VwRTpump",
+     "bondingCurve": "2xbcjRoKxb8edxL2WX4F1ZLfJTuTLZchcEiXAh2JiUdS"
+    },
+    {
+     "signature": "2Q8e6TJjE8uVLuKd1m4y9ZuPZK4u88W25cM8N9yupEYthzCWH1o9fqRGFa6G13cHjjJ7avYdpKxXsQ4wAJP1SLc9",
+     "createdAt": "2026-11-30T17:18:06.000Z",
+     "mint": "ADudSe1VcWfqE8PkQFwDJhimKq23yK6idV6Tn9d8pump",
+     "bondingCurve": "9HpRkrTVeFR4HzgdVbdyG1tGYvH7Ga8RkuNgseYZiYDC"
+    },
+    {
+     "signature": "5LH2efrR1EBnfD65ShJFiFUsixby18hRQZibpA9Fuk2tSncDnWra8g8UNouPkQ1BLyXd7nfeCFbZREonwk28NmWk",
+     "createdAt": "2026-11-30T19:54:47.000Z",
+     "mint": "8qaZymEEMz4BnB8TxkHhHGDE47EyPKrbwQG95kMyeydC",
+     "bondingCurve": "AWNteu6xKs4XuAYG2osjy56ykC7DSEuet4uFSHNkP2gx"
+    },
+    {
+     "signature": "3LgBBvnyrTALxLwdBoMcDuEzK5WNZYpJsGeUrpNFws8eGtoFayEbi1rdW7SJ6wqBD2zNG25FGpE2xYG92TWkoFmQ",
+     "createdAt": "2026-12-01T09:48:45.000Z",
+     "mint": "uv9UtKYyj3QPPDCLGeF2fHTinMfe2tegb8dxxJByZ3C",
+     "bondingCurve": "6dLg9MwhFNiLVhRUpYPkFacs9XrAv8vPXQnfwk1NHRg6"
+    },
+    {
+     "signature": "5ArhMjneTfcg2x29VhwA7GK9jT4dTE19z358L4vrxAB1b2KkMuE8gmLShW2Em7srE5fEuuWYpDm9EHjXCtrpzD3f",
+     "createdAt": "2026-11-30T14:47:06.000Z",
+     "mint": "6jNzsnAMb4Bf8LnnTzdjbojaDKqFmWSuiRpiUcE5pump",
+     "bondingCurve": "2p4LNNmK5E9qUATRmXVS2dYAuxVWSsawbSDfC9e3NU2V"
+    },
+    {
+     "signature": "5BbPoN6tPsESuswZJ1zD5uwwrjRPYvMXePWNKqNUSR6X4KSh6f4pfJxeobsxywNwAdTh737HcSE6qhyqfMgrpriQ",
+     "createdAt": "2026-11-30T16:19:05.000Z",
+     "mint": "3m3NxRcuRgm9jb6uqhUCsGjhGAAfiVnKVmdYNhjSpump",
+     "bondingCurve": "5aQtuMPkZFR7b8S11Qi8DkMqzpXDyAZQNk8QYE5euHks"
+    },
+    {
+     "signature": "3A7oAXoW9far4QK1pq2er5nQw1u58XuiqDMNeDxvuV56X5VVV2N5FjgY6dRVi92d2yCPJYvBf7fYVS6L2KFkoJXz",
+     "createdAt": "2026-11-30T16:08:41.000Z",
+     "mint": "jc6tC46GHW916yohChP63ZTPN3JuDJeZFkyMbfXpump",
+     "bondingCurve": "GigcUYbNdaR8noVCn1Sp95zwVzQoykJfoKuTiH5TF4Nx"
+    },
+    {
+     "signature": "5wDSfndRTvxP65ZDpU3c78WRyK1YBxS2ehDKYEPqmsEajmUS9RhHN3b4vaCawD12icMpZ9CRfMZJKyy9ctttnoQ1",
+     "createdAt": "2026-11-30T21:02:26.000Z",
+     "mint": "Azo1ajTYeBXoZZMbuTTzj7eSDJHmjM3T1Ayp4xCbpump",
+     "bondingCurve": "9Vuf9QyttHQoJ66zNG8wTT9BeeMoGmXv2PwJczyNJaek"
+    },
+    {
+     "signature": "3Lb7c9nNr119jHwHCxfYinxFPfxpGWwuP8AtRXtQxtaXAM4Se878516kYixirvDuypWEP5XNN9o2f6nXrk1P59Rr",
+     "createdAt": "2026-12-01T03:13:00.000Z",
+     "mint": "DTZqxLVmAVbGDVLZTyZzLYuviheF5LNQy6Grmm8kpump",
+     "bondingCurve": "A6ZUPtdx1aQza31jYw1kFcYMzWxJw6CeSWQaRFsviVN2"
+    },
+    {
+     "signature": "3kZuAxbJCmmBzXNCS3rYSTa69LfhuQ4RGu1tMSRzWCbkPLqJLhxLbcuTkaFxcM2QK2m94ZPYjAAirKpLUUX8GZD6",
+     "createdAt": "2026-11-30T15:03:27.000Z",
+     "mint": "G4gJ5tmqu22spFjDmar8TWaUiZmuPJ8c3iM422LWQgBE",
+     "bondingCurve": "2rDMBT4X2WBTm9D6YKsutPgkpHutPhGNZmFJbXE39wzx"
+    },
+    {
+     "signature": "2LSm2c9fU5Zqcp74YxfaKboTyt5Hk7fBURuzCuti2WqV2c1Uz3SvQUVxmaAPACWdBp3X9cDV2Q3ZwrS6cBbB7ji7",
+     "createdAt": "2026-11-30T19:53:58.000Z",
+     "mint": "4UiSKMeEjEoe7L8Ki9F6kXuAxjqKzfy9Kym3EjqMpump",
+     "bondingCurve": "62FHhH3xT63kJDWjgUsTsGSnHUWNtSLB4wNuzsk9Tto3"
+    },
+    {
+     "signature": "3XV9797mkxHg42zg7U1UFegEeE7oMu21mPponrnvCiXpUAJUjHn1U1TKxHX3boRXaPpQGwgVbp5JDZhibBJcybQ2",
+     "createdAt": "2026-11-30T20:56:30.000Z",
+     "mint": "7PmWVS8UdyZDoAP4ix1eT62iKuDZfh5UejTDhrFepump",
+     "bondingCurve": "9gaC4Vn9wz9MvmbnvJgxzpDRsVChJadqXu8fYkdo5YBE"
+    },
+    {
+     "signature": "38pjXFsogD9RsMHVZTxwJ62S7YFEteu6XcHwH6tMikN4bjxnk574o5xmuVjmVCiikGUST4VijessRLxQrrNyw9zq",
+     "createdAt": "2026-12-01T13:21:13.000Z",
+     "mint": "4nrKJ1HUqvVD5KYvS3h8d9Fk1F6wNUtSPYjjeY7Xpump",
+     "bondingCurve": "GrPGgEkRnnmP9JSnH3MEntkBZ1kuT886QJ8DGW3a2iu9"
+    },
+    {
+     "signature": "2eftKNKRWzYPjB7pphFFNq1BBateSor5Qv6RomyPmf2YaGeEprq2bLpc6KAUNU5rKATKA6dRAiEch1Ng7A28GUjE",
+     "createdAt": "2026-12-01T13:28:54.000Z",
+     "mint": "B6kCne3z4qw3J981bnt1mkiMMTGvaszAk6FXUsfypump",
+     "bondingCurve": "HJmaaabjFRPBjTnG6DRRNC7aSP9x6meCi8bs3zM2sDaP"
+    },
+    {
+     "signature": "5NMwZttXraHj6jC3pq2tPE58xNQ1qVtV4VkwTegHnkBijoeLGefaigayCmrAeE9tfmFrQLGmStEX1wtoYP68znnD",
+     "createdAt": "2026-11-30T20:05:43.000Z",
+     "mint": "25fS2UeTQd69CadJ2tWQireyKvz8AiJKyWxvgSSxJvYT",
+     "bondingCurve": "3jx2mCnkLkWaxpimsg4GbSuHP9evYBXNiknMfzBUCSFq"
+    },
+    {
+     "signature": "2w88JtHn6gmC6TkmxpiNaQDZroEeVgGQPvNN95hoqoovK7P2fEF1rRJ57jfowTRPjemVqjBVjgb9mbA5idvUYkHu",
+     "createdAt": "2026-11-30T18:29:24.000Z",
+     "mint": "28LkZHaynhJnajeWs8km9Y9t2G4tRMgcfW3QEVzvpump",
+     "bondingCurve": "3617MSfCw1XVCSfu2aguJumWNPXrxFc5oo3w9kHzzRYH"
+    },
+    {
+     "signature": "52CXqhY9RmtgdBRyzeS3JTpb5m2mLfjgpCFoes6kVZ9MkFMutjDWtX7WtftzmGbgwLX9FemwmjKcCkbDTUw2ie9E",
+     "createdAt": "2026-11-30T20:41:49.000Z",
+     "mint": "5ABTdJTBnuEquo7mMYUsf79VfbJEqCj75kPKcW2pump",
+     "bondingCurve": "F9baL9WuSHL46B96gnzwjn5aFsc4gV9kcDgbtPYJdTQi"
+    },
+    {
+     "signature": "59kaimcnTwdV8nKzLiYrSLY8fBMq4oHikAdJMWA7L8HXqShDu7Y1NwET5xuxKZ5NAhVTpFQaaDEsvmG1mwt7vvoW",
+     "createdAt": "2026-12-01T09:14:39.000Z",
+     "mint": "9TqxW7n1dJCnesdPzqUeAJKSb84Z5LUUttNTDv5fpump",
+     "bondingCurve": "FAVcUPHKevrzxe8g9onLYkS95tC4CEadELKZeCMgR9pF"
+    },
+    {
+     "signature": "4oHkKVDseW7dCNv4KwWznEuzTJRHfnkxWuQneyWCnee9L154sh54MyCGWovHnYB6giUADQbYo5Na9u2pUgCa3hkd",
+     "createdAt": "2026-11-30T14:30:20.000Z",
+     "mint": "21AhQfMqB7X5Z3e19HbE6hpdxbVn8mtqkJtMrWM72o7r",
+     "bondingCurve": "BBKWQfSC2PrDVpZEn7zzyGndkEeET6Dfsi4pjh9N7kdS"
+    },
+    {
+     "signature": "hYgQpd4UZ8jm8gg7BwBDb9yY4kJhVHxdFnbVCSNC43SvvdsSpwbc6BPPjh7Jih9DeE4MXEs87F3tJNDbtQX9Ez4",
+     "createdAt": "2026-12-01T03:22:09.000Z",
+     "mint": "BfTJzNVRoQrfdk5mwfTLrZjzKoFRhSVhb26ATBXopump",
+     "bondingCurve": "J8cdVkZp4Af4V7KAVbVPg48os4qdqwnkZpAMg3MtCSPZ"
+    },
+    {
+     "signature": "5Szny9oLaJMwoy5XK5Rb7Z567CZ73NLvgd79idyChsaZkdC6xjuAHxkpRDfPnPw4MG3LaTLKgYabk1cubmx29VQv",
+     "createdAt": "2026-11-30T20:45:21.000Z",
+     "mint": "9hxuAwDN3SrV4QKskP8zVAbcfrmejQMBhdgro8ckF52G",
+     "bondingCurve": "8dSwxq8ictMWHDdmG5793NvEnyE5BaJmvcW4Dfv6XnzP"
+    },
+    {
+     "signature": "2zN6zEAfdMp6oj4S2trfYRXgSQjafuXiuEHp4U1QQsuXqVFKZmy8tL2tstowpGeNhjeQM16wWghJU5uJ9MqmeCup",
+     "createdAt": "2026-12-01T02:40:15.000Z",
+     "mint": "4FD2LAhpndwToVpwqyqJ8KMLBKgERhtyNQUJagkLpump",
+     "bondingCurve": "EbQhfE6Ch85Ppi3hs6yj7wHbDCUnR6fVQPb8CotV8Kvn"
+    },
+    {
+     "signature": "4no6uhHBTXU738sf4QYbWTM5xwi7C86oTR4ozGRoy2CBg5JwSjgU8QaBNnDhed92pncXNGVKSwwvzzXKDyJvAbq2",
+     "createdAt": "2026-12-01T13:07:51.000Z",
+     "mint": "DE7bpRgptamNDwnEgyFL276R7o5razTxVE1Kacshpump",
+     "bondingCurve": "778CYxf2jjorJJQcAqk2CfHCKzaq1zNUE1zCSyAbnoEw"
+    },
+    {
+     "signature": "3pWeuF2sbrRgrLKjP3dmCmoM7VFvbWjmWZRysy1F1QEfwVmpX65UZhGJTBPJS6tQNQk3mPK9eReWCbXxCxJYCjxi",
+     "createdAt": "2026-12-01T12:56:22.000Z",
+     "mint": "6hubkifY4TGLhGrXcdjUpsK5QG1TwM819cT6BnwskD97",
+     "bondingCurve": "3sGaidD7fqdLvt72xFhn23V9LR25gKuJsoJYLeN3Wxfp"
+    },
+    {
+     "signature": "67BgerbQDzRaAFJecnDQj4pKPfuQBYLE7q44N9NwwAUcCUpbfjM21rGfn4Ntt7bBhWZAqpiZSfBDCRpNCrKQ1vKP",
+     "createdAt": "2026-11-30T22:20:46.000Z",
+     "mint": "66SXL9VohCsWGLXRE78Q72brFViNGGGpPNmcczr6W69H",
+     "bondingCurve": "7nZH1Ts9qs2YwDqV7bNmiapXgpZD4T3KnKLZif5fAL1Y"
+    },
+    {
+     "signature": "3S9qjaF3MXb3X6oNPhpEfa6qthZpenXCRQgyZrMJkmZ5PgShfCKidycnGuYCNGZMQfXxxXAedSWtHVUQvEJXHGAU",
+     "createdAt": "2026-11-30T17:44:43.000Z",
+     "mint": "5TTD7qXgfwuCT9os3fnfzHssWFgPtkbALuwd74wDpzgs",
+     "bondingCurve": "GMKBHDPQNkuHdc4SKH692fB3Zjf3zo7QrvtA4j1BqnTv"
+    },
+    {
+     "signature": "9Qqa5nMtH9cV2a4u7ELm1SLnSfVveJR8XAvx72yhhjwSJLRQcSRYJACte6VaaorR94nw9fkY8F7pmXbUyh4FSp5",
+     "createdAt": "2026-12-01T08:08:10.000Z",
+     "mint": "Ao3SF4fKAVJDCPzW8ciVHA39oaJWnzq9dU6XNHojpump",
+     "bondingCurve": "GHhggZQ4jSoavkYeKmcxcQQnN5zWZWSmtHmMc1zvk45T"
+    },
+    {
+     "signature": "4zh2kaJb11Nhg6kripcV2zyn9eH6y7TgAQFD1kvzm3AWU8g2mvz6aPjCuPmj4YAg78eGtRyd2EMjbwKWCzLHVxi4",
+     "createdAt": "2026-11-30T16:19:53.000Z",
+     "mint": "FFnCgdbVc6HDLhCSHwXiNneLaUJQjgNAR1BffwMYpump",
+     "bondingCurve": "JBJT9mbwbNMzFFKYYig5b1M9KPyzz8uiyqUdx78SWTC8"
+    },
+    {
+     "signature": "41GUo5NNbMuPH8GYHLd1JB86coeSoccE3WBdvTpxZwm67jx8YwiaSgLEnacaWs1wurgHB4PDjFYqwdHmcQLhCnFw",
+     "createdAt": "2026-12-01T11:56:53.000Z",
+     "mint": "BAzbfRVdMrAKbpSEq7q4XgHJbCgYwzd5uDMEXYzBpump",
+     "bondingCurve": "69z1w3rNuzYjY1QMmdNT8xgaxAmxm7FeKzXTGEnrMagz"
+    },
+    {
+     "signature": "3XjHxS8Q3y85N7dcCi7RDSL9McJhufC1mZd9KqfDNw7Uxw4pNXgmiZbsTcreQogEnEgKWUFQDe83Fk4qrWkNNU9u",
+     "createdAt": "2026-11-30T14:36:41.000Z",
+     "mint": "78uNGWRNVfGPgeZhympP5nKyrNqeHPxJL9cphESsZppB",
+     "bondingCurve": "J4qgaDYpEJg7PpUqbNrokQq3VYFPfvegEwUfr8ELmfEx"
+    },
+    {
+     "signature": "5psd7gbNhxZNLKXQtrdCWfN7bAAbeiWyFTFHuLmzRXrouKoE2qxGuzkYxWHh1XGkf5xxx4xCNnWUeRr6HroGizp8",
+     "createdAt": "2026-12-01T09:26:24.000Z",
+     "mint": "6Y8bhpJmtiiPfF8ngESX7j18xNbHGDyPxksU7TUbpump",
+     "bondingCurve": "B1AKmtkTK9cDXzS4JXsyEqEJyJ518cMgXv28koG2SdKg"
+    },
+    {
+     "signature": "2WqJNd1N67yc6X84opBezRM1ehjxiAKuW3q62ksjHJf5UgacHAp4AxgDNEN23ZDC7Z384x4M5ANU8ibJt8mQtACS",
+     "createdAt": "2026-11-30T17:04:56.000Z",
+     "mint": "6iqg782Sz7qew76GhdmDfV56HN7Cxw1tronKEwbQaqw5",
+     "bondingCurve": "8N8f2msnLLGfq1cT5s5Hvp4VSmv9HvM3woZ85inyAf1N"
+    },
+    {
+     "signature": "2qyqgoWVRxDS1seiaSFvLQQCfsqYDZgaUkFHgXU8dDvf4XX8E6Cv9TVpC5w1wk9VLexcfNtycGjx4WLjeNJErCtT",
+     "createdAt": "2026-12-01T13:46:11.000Z",
+     "mint": "28NGScQ278ZjGjuZhGYucQP5AuuceC2a4hXeWWZfpump",
+     "bondingCurve": "G9WUPPBChhkCmGvVXL4GDyYSKNHy44iN5botdNngBKiw"
+    },
+    {
+     "signature": "4bMFW81UqSoUznVsFLfNzkpWrVrJUkVhZP1JJb5yk8DPWaHXE2S4VGKTqU9bHGTBkEUUDuPY2QHcVGCjubkrfk3a",
+     "createdAt": "2026-12-01T05:31:32.000Z",
+     "mint": "3yEXK5dGXLv4sWZcrwC9wKCBXwzhVoPkqcbjpMJDpump",
+     "bondingCurve": "4v6XEG8PmgnrX4mzmZNcEMjb4H7FP9XGwGaCTQ6CqJ4i"
+    },
+    {
+     "signature": "31EoGXKvBaUsfY1VL2SjheW38LzpNfJEAM5Rgn7gTHfUuPq4QZvpaUs4aRoSTLovd2qimg9g7Vz2bbqRmYHNjKg4",
+     "createdAt": "2026-11-30T17:59:17.000Z",
+     "mint": "C7gDFCATChraee5UXKdG9VBaSycML5nv9w3ikeCWpump",
+     "bondingCurve": "BwG6EupgEp5azmxSxhYvUC22QNhXqbXGCQLqo14JMXia"
+    },
+    {
+     "signature": "3TotRU1Y2e7rfMK5L32ZiJksXAKPLnLYFNzPAGhrtyHkjQVRSaeKdPJGpbap8gptisszMsBeoVNkoqzPf3XjrtQd",
+     "createdAt": "2026-11-30T22:51:43.000Z",
+     "mint": "DZ8phnT9XjZczzBbmoZU8omQS5p99h94E1yTHB5Rpump",
+     "bondingCurve": "6uAqfevoiDsYtJMjafsbtPueWnJUGmWw3c8Gvtp4vRmn"
+    },
+    {
+     "signature": "VuyyeERnSGqEuiwLSQRw4BAzFHjciwA6fma6tzytuHtkJ94Jw6FjJFaZLp1gSNhRduPvFxMVxzoo7XnYnLicvNj",
+     "createdAt": "2026-12-01T06:58:00.000Z",
+     "mint": "FhFE2dG7azgLBjHqJazjsMKDLP3sZgyJ6y4tKvftpump",
+     "bondingCurve": "GtJCbRdCH2B61oFGQs1SpH7XixuN3dSumEwXe1M64RV4"
+    },
+    {
+     "signature": "3g7Bb3zd5jU7PiusfuhcdUD7vWSae5qfP1ydFqH7psPXXKD3N8D6UnnmC1AnjQYQuR1PVLwdA2eo225HtwK8r7uH",
+     "createdAt": "2026-12-01T02:56:35.000Z",
+     "mint": "4tUn2q6bdN93TGxxtDZzajCkFVM36XPaEw8rjGSypump",
+     "bondingCurve": "FGBvMt5eLKAyU7Ubi8o8V6ZritSLPWDFHcv6Rk9g6sQP"
+    },
+    {
+     "signature": "yfpk7iUpriysP7ccReVXJHGoPRPJYWeLehh2t45gPh11CGLNZ7N5Mop11TaNcWhwyboyJ4mjKpnf6uz9ZDXFzBu",
+     "createdAt": "2026-12-01T08:46:14.000Z",
+     "mint": "5TYW4m5pLKQAnCq5ELKkmzajscL4EVSXnp4vepVNpump",
+     "bondingCurve": "8mDsPqX3uJ7io8mgKRZ7Adu7adY9LpBkdkgkhiJqmDT4"
+    },
+    {
+     "signature": "3bKP7WYQFsFu2HGxf2qz5LdnvJ8w5s4HtTw6njvUE7f7BgUCEv69grSuJ6LCBMQcntjD9V5RpApLWzSasGmzMtc5",
+     "createdAt": "2026-11-30T23:29:12.000Z",
+     "mint": "B9KauDkTy4FnH9bFWPCADwNuUtdjGxLmt7fnMg8AVjWQ",
+     "bondingCurve": "6XErPCuu7mYgj3tfKbAcKN8eo1fX4RtXmGzfAtAajkYq"
+    },
+    {
+     "signature": "5EugvB1BwmBhT6zxgb8snnP446JtzGbPabxvrZ4FYAvzGq28rnn1juTcwZev8ANNJSebtSjLN8GaUYeEN7jVeNwQ",
+     "createdAt": "2026-12-01T11:07:29.000Z",
+     "mint": "2DgimYEaXtVsrfxeR1VHwk7eHv34jJRYJzzV3fLhpump",
+     "bondingCurve": "3znMr2kg9Fnxqb9qzxjQTvz11aLwguvq3PFPp5YpLnMj"
+    },
+    {
+     "signature": "3ZrEcSJEJSaCjxdKxyeWLY65RmAgpwUEG9T4wRYekWj2KaKp9jJUUA4LfqeTJ2hzauheDF2kW7gmA8EaCsS3dW6",
+     "createdAt": "2026-12-01T13:03:16.000Z",
+     "mint": "568smhqNTA3V1JJ1xqmcfbCKi1bjvZsAi9UZnJcipump",
+     "bondingCurve": "GjCbV2RaN9KygiZ6wnM5Zw7QSbrzXgpDnvfB32o2saYd"
+    },
+    {
+     "signature": "2q9qjrE1Dnze5dXzrG5qKsZz6E7KkC3KjrL2zBiNd9KbjDmrvNMVYvZtEssCtq4xdchh2wSAzaCeLV6QbDsohqyw",
+     "createdAt": "2026-12-01T11:35:03.000Z",
+     "mint": "832QMJ5Z6HX3kJ22GP2XZ6wwbQqow6G1T3QCfTvgpump",
+     "bondingCurve": "GfbBGfZXshngYXDoPTLwTu5ix9dgcY64Gm8qjtK5tTt4"
+    },
+    {
+     "signature": "dQyY61LRQpZk8tnrikUcPRcuNRUi6kifejZfP9EENQ5Xix6Udjs4JzQM5FmpfuTqCuBEpUTgLZdqczgxhPiG3xU",
+     "createdAt": "2026-12-01T04:43:17.000Z",
+     "mint": "EPJ9DFfqygpZ8L25Be1ym8wwm69cHhoaz5o4zoSTpump",
+     "bondingCurve": "DUEAMYf3ocvXYn6S4Hk8Dzyy4nTgnzibyx3FXs6s1Rt1"
+    },
+    {
+     "signature": "29wtsVrzx9X5Ghwo2X4nabmQiw6h1aHkEVzoWksdLErnwaBhkSQqefFUizZBJb5ETeN2ZUcyXrWCLLYZp2jet37U",
+     "createdAt": "2026-11-30T14:25:21.000Z",
+     "mint": "7MaKzUHaYqgHZ4Y5c912cJAjn98YubKZFY8fMgJJpump",
+     "bondingCurve": "J2NNhaK1rWfpSpeGVoiZn9N8gFevumKfkFHsHmdWxtpN"
+    },
+    {
+     "signature": "5w8KZSgjiws7bFDwdsPzNMEgZh5TZ3C3JsfZ6ii4BBuBSTJvGHAP5fy72jeFXyxq2c4YxrvKKm6u5U28ZPqz8w2M",
+     "createdAt": "2026-12-01T03:45:50.000Z",
+     "mint": "SANTiMHigQcqqxbsybWMjTAatjUwQczh4J5Agp528zx",
+     "bondingCurve": "AbfUhETAUcE6sqphS4jJ4suRFghPsL1E4r1QHDRWV16h"
+    },
+    {
+     "signature": "4bRj578QkHTKuiM1febDgBBgsCxH75PMit1BGvVwqS1pb54sDWofwfzcvrzMVGWZP37S9bZZXrHxdRucayJrL6Pk",
+     "createdAt": "2026-11-30T14:32:29.000Z",
+     "mint": "28LXz1wszMmExpdKHR8UQHsAkFa69zANE9aX1GYjpump",
+     "bondingCurve": "GKBKSQsG8pQYEj35Sqbya9ocW3MckearwyYSqVJeAhYp"
+    },
+    {
+     "signature": "2Nrt6tW2yeGehGFaRnH7NM7o9acHzQfb2EwrLGuagJG7RJLsX7zfe36FAWjaLHWrwXLZ3mvmyzieN5o29C1bwQeL",
+     "createdAt": "2026-11-30T23:02:04.000Z",
+     "mint": "HFuFn8LvkEuqMTw8tvV9HAj3hv7TS9qN19R5aRufpump",
+     "bondingCurve": "7Smfkfnv67GkP4xCWA8CFLR7vWvWRFBd58qCzMLVgE7f"
+    },
+    {
+     "signature": "3enpfVSzT6HtQ773EEAxGxC4HcfBDs2k95BNxE88KNXwKQ9WvyC88woi7inpWBryr59CjbYJP4tURpgaS6WKAMu7",
+     "createdAt": "2026-11-30T17:56:18.000Z",
+     "mint": "C2ABorRFtr3wxVBTcyRAAzBSU7wVqf626FZPVB7oNyab",
+     "bondingCurve": "F7MkMcH1tMBuCcBAENjxVjTfDmc1LWFQg6KqDiU4pwA6"
+    }
+   ]
+  },
+  {
+   "meta": {
+    "ageDays": 30,
+    "windowStart": "2026-11-07T14:19:36.000Z",
+    "windowEnd": "2026-11-08T14:19:36.000Z",
+    "populationN": 39686,
+    "failedTx": 2829,
+    "drawn": 100,
+    "seed": 30001,
+    "observedAt": "2026-12-08T14:19:36.000Z",
+    "source": "Solana RPC (mainnet-beta): getSignaturesForAddress frame on the pump.fun mint authority + getTransaction (Create)"
+   },
+   "rows": [
+    {
+     "signature": "48KsLnA4ATAY8jphANAg7PaB2qcp6edxiyvo8pXmyk2nqPZeRqcTonqsPFsJ5h2bND1eetRw8VA7aAeQZy96Wojv",
+     "createdAt": "2026-11-07T15:45:41.000Z",
+     "mint": "J6rFTkjUPZpErVMTCzaPRkMQxknmnTMKhnJkQCaZpump",
+     "bondingCurve": "AE4AGR1gkzwEgVdBXWBwjVriYLSaWGp7qhEEtn6iVm1F"
+    },
+    {
+     "signature": "42sT777b6LQGz5NyCaNH4sB35LsZqy8nkmdX5ZMDscQUwQxq21wGofFiHCubHmuaYSwQT5wSZnUYosjpdAYFkDzo",
+     "createdAt": "2026-11-08T02:23:38.000Z",
+     "mint": "3QE6eBAtCJy4KaLvZX1nSjsDUFzxe4VJTMSdYzKApump",
+     "bondingCurve": "CXx5TzzSS6wevv2SDaS38Yhuvn1FyurTtmfpzpMucr5D"
+    },
+    {
+     "signature": "59WHWGiREKNXwCajNrPfB43tvxyz4LEZnY2AZLsuxY2n9MnxAbrEEPauMbLknjjHSfcEtxNAR2a3KUBQb6wwtwcj",
+     "createdAt": "2026-11-07T19:05:56.000Z",
+     "mint": "4xJtBXiBaqi38izhz1Bg6SeCrQrprfjbrn5xLHAGpump",
+     "bondingCurve": "33idZJuBLWrHMtKY5AvrYnnRa9o328LX22tutg2tfsZB"
+    },
+    {
+     "signature": "uhycuv86uXHipKahAopJ1EjfRMcb6MTUvbcvJwzCtHK2y8yYf4oUbAPDtdEPCnaZw4zZG299vjXSQdpAfGR8irk",
+     "createdAt": "2026-11-07T20:44:27.000Z",
+     "mint": "99p3aznhnNhRVQBW1jYThaWgVMRdQ3DAM6y85KBTmhg8",
+     "bondingCurve": "GYkKV6xdsobiRNhuYS18cWU6wAtkL2paJDmurkJiqa83"
+    },
+    {
+     "signature": "3oQmKzKFQovyuLJQgTMuetBiQ4jU8XRy5PzuZbs2vKzBb7U9fdubLoaLgvf72SYrtbir6SVtSE2PYGhg7Rw1peHY",
+     "createdAt": "2026-11-08T08:55:17.000Z",
+     "mint": "H2a3w85Hb5ZhzL9yohLnZcZvg9ve471L8sBHb8hepump",
+     "bondingCurve": "AwUT8xYftSPfw861YpoqijfXjktAGD6fftsQ5e8ox2Xb"
+    },
+    {
+     "signature": "52oNk1DtKH3oWcgGRqEJiPREgTaiLrwsv62R5m9wQ4V3SffyMuK5Pe8J1PCp8bT6r7W9yeazebtiMrrpgTwfmbvy",
+     "createdAt": "2026-11-07T15:21:06.000Z",
+     "mint": "BvkBAHFiVhp1gUAcKmqMh7tXjgZajygS1eHsCqf7pump",
+     "bondingCurve": "7MEMquuGHyQwHrKM3xAFZimoeboUFxTPmxhkJNfMUXgc"
+    },
+    {
+     "signature": "Nv7Fs7ef3JTThrr9ETVK1hGKD8afUxpqjaQjT5TkzXUde3Nzuv8d7p2iP6qHp7F2aJtbQzw2TDoWf2NbzXMX3Wy",
+     "createdAt": "2026-11-08T03:38:48.000Z",
+     "mint": "EkL5PoWA9kCHkK2HecXG9zMKEjCq4gyp4NxjKBN2pump",
+     "bondingCurve": "8pWCkn1zfYQZvigfRVBXgdd6xykDusYp9uzUWMx1n6WE"
+    },
+    {
+     "signature": "4YDe9sBixzuBtnQbL1rxAy1nPvbcCq87hBqjLXb3DpNrM11k9JmdkpGhEdi7RE22XS5sGVfcUh92jNFLvA4yZzNX",
+     "createdAt": "2026-11-07T22:47:23.000Z",
+     "mint": "58hp5bt3jg7TA7baxrPcy1yVvfUQBLY64hUktBiWpump",
+     "bondingCurve": "81khmzmkmLcWr4TGBc434grh9pzWN8mAo47YABwwVsn5"
+    },
+    {
+     "signature": "HsbXHj4ZuayKU3dFCc9LrE85yAUewNSNoQB1e4WxcRLayP1SgUk3DLiAgbFfCzQWcpfX7abT1iEFdHmYbVr1XFL",
+     "createdAt": "2026-11-08T09:14:48.000Z",
+     "mint": "9etbW9CxDBDZkFET1JMS97Fe21CrAkBTUTU8h81Qpump",
+     "bondingCurve": "CFoErGNTLfUY53dN8CWed7gUpKteNv2M5w2MqkPXpYZB"
+    },
+    {
+     "signature": "4a3J5kw28KHgqRp7cqr9yCp9qT8NsZRtHddrXWEjpA3jJ7CpkyhT6BXMRh1hPzqxx7ZCNLDd2MBx1EobMSp6HxNR",
+     "createdAt": "2026-11-08T00:41:27.000Z",
+     "mint": "34cv2b3kR8Bq5MRje7X3GPgypw3zSGAY5dcM6ohqpump",
+     "bondingCurve": "CvNeyfiDNSn7BkPZ3tJQAUKDyGopVUGVQPMYtruJF4ia"
+    },
+    {
+     "signature": "k5om9t2TMSj4e2rsevZzyrMTLB9HckHvBWr9cVUCYu16BeWLNMyyyybiYGZ1dsuzDprsj9UUbJSvjgU5WkWtxwk",
+     "createdAt": "2026-11-07T15:29:31.000Z",
+     "mint": "HG6v2kYAhGNFwqiFEwdZZpgshPKDx9E4TrphfwhqHkvm",
+     "bondingCurve": "6Wm9ZiiMDpuFFDC6CHJ6VA6DyjmHx5zoHmd5PVf7Yohz"
+    },
+    {
+     "signature": "Ga4eeKBPpLBuXZXA7SXA33AKazi3jgsDFayHLLTeeGdzsWbFY7J2TeAHBtBZn7k8K7JgY3rWoxuv1sY5BXmgNzJ",
+     "createdAt": "2026-11-07T18:42:13.000Z",
+     "mint": "6J3nBNia7vYh9yiAS2oYgTRWzWqmtW7HF3Xb9jfWXsXa",
+     "bondingCurve": "GwNQ43LAwwacDYL6XhzxSNgCEH8JMGjx4LZHzRhyKmKY"
+    },
+    {
+     "signature": "5nUTmtb1oDoXE3xQz9BtRtJqug5WyEXAG4k9vpxBfU4mW83N4phE8FcS43RxprC5GwPZEZcjkV17boyaJbuHoJc1",
+     "createdAt": "2026-11-08T06:53:38.000Z",
+     "mint": "DGNwe8VPHo6JACY1tKqaEt7B1mwPkK3hPLKQtbHopump",
+     "bondingCurve": "BzzL9v1yPPouknGqsEuZkY464V7Mm6eMc5b61n3LZ5gT"
+    },
+    {
+     "signature": "2AMDNSBwvDJUFywaxt8DVzFd3xkxGa76nMSnZXyb6vwA4m9oaXmdjLbxw1foJbCKh31ihrxEjwPhw4dkPXMB1R1B",
+     "createdAt": "2026-11-08T11:46:31.000Z",
+     "mint": "D4imc5zWXWz7Nvr3nTH9WRG6F29T8xNq8btfUS9Dpump",
+     "bondingCurve": "5tE56mQWdw8WMvYBpCqhkVdBoWF8KzQL2pEVdW55ndsD"
+    },
+    {
+     "signature": "4VvZjWDuLK2cRmieh47HsMn3un32HXeJnPJbiziYAm41uifX59L5pcud1ohz9qwNwzP4q6YeRSAZHYdfy2wuJXq4",
+     "createdAt": "2026-11-08T03:40:18.000Z",
+     "mint": "CT6s6EE2X3u4WgEbNkAbmhxwWfscqEy8mr7xnp8Qw5W6",
+     "bondingCurve": "3m9poHBbucsiwCQDWynE6zwAZhfzhzi5JGcVB6Pm3trg"
+    },
+    {
+     "signature": "47iCyzAJWYNSgLcmaDXojYPHZ4CPJk3V3DZZFVTQQ8BQcex8mtAS6TZkTEJr8cWniHLui6eBzTk4RLi2wdMq3pjL",
+     "createdAt": "2026-11-07T14:42:10.000Z",
+     "mint": "GzsWYL9RS3QUHnXdJqG3VLcRVP57ZKfoH2LYWx8Epump",
+     "bondingCurve": "3o9qqD7GwyoDJMwF8v5SMjGUTN6nia1XSc16cwRVv3pn"
+    },
+    {
+     "signature": "2mRK4GcbZWjKhYdJ31B62rk7bCEvzDidm3L978YttidPoYrgeBGMLkjQdS7KRFcFwf8xzRTeEDK27ARSPzpUY24C",
+     "createdAt": "2026-11-08T00:32:10.000Z",
+     "mint": "B8XWbDPgjZsgbZ1DtY6jZRnh3WFABNDWoboAwhHxpump",
+     "bondingCurve": "3kD6UuVbVs9Texq7N5c3mSQjAYwpVyoXbrAQsoTPinJ4"
+    },
+    {
+     "signature": "aMKTkYWksKTnc5nheqEF1zgSEXH1vjefY1d1xByQA7wvUyPSwTbxrtKyfxrJabaQbaUtoc2pNXESZS4sXwuULp5",
+     "createdAt": "2026-11-07T16:40:37.000Z",
+     "mint": "H2Ae26rssAWFHGNQ5V6JTFTUD69EgrV353zzbAnQpump",
+     "bondingCurve": "Bqw8g5r5jcDq6DwXmXpptZRkorTFACdCbb3wJcHUcaV3"
+    },
+    {
+     "signature": "8zX7EtS5jR2zPzvpfjTduhvkAMvaRmzkt2zyuyAGKPt8S6jT7r6ki2LngSSkZZeyKmqMNM4J5A53cmcCGaYqj4Y",
+     "createdAt": "2026-11-08T01:39:27.000Z",
+     "mint": "4bwFtKXaYJtpnTZDp6r8rHwBtz1mze5mzCHoY5zBpump",
+     "bondingCurve": "FEVja8Fuf9V1dpy7SDBKqpAwyMo8fWHSUVumtALMLi9q"
+    },
+    {
+     "signature": "4Bb2svBUxu3YijQighMqNVpYfWfGAbS3htWBYGvnZem1izwhmsWpYoY18UyAo3smRCVJMY8JhGpswcVnjrRyUC3P",
+     "createdAt": "2026-11-07T18:35:33.000Z",
+     "mint": "25nN8ukRMhpo6218mFobPgjgwWNHLnXgfdgtyyQ5pump",
+     "bondingCurve": "7BMSaKigxW5he7VHqsXQvYoaXbD71dQdxPzpNTDDNP5e"
+    },
+    {
+     "signature": "48RJaHGpUkcqGWFgTXWwvy8xNLMvNfjcSHRiKMX6T9n5rNVakfBVxv8uMP3LrEXRhHNLTpNoFnkqKTNrNXUJreYp",
+     "createdAt": "2026-11-07T18:05:21.000Z",
+     "mint": "AGk9ajjzMm32eDnh2F4F2RSJmUwKWkrunjvjy3UJpump",
+     "bondingCurve": "ECzXNJnKAGd1c75s3YKXzLsN722J8gnTg5kiMoTtGYTC"
+    },
+    {
+     "signature": "4JLE7mddmw6cXjEbqThnrxTmhCWKhTQzAKr7PemL1p1nqy586zeN8WKRbg3BKRRvGa4nrHbNQQUD7TszRMcBJfC4",
+     "createdAt": "2026-11-07T18:53:53.000Z",
+     "mint": "3NTPj3Rm6karuW38qu1iSWtWNkWaRYUZdJvECTThpump",
+     "bondingCurve": "Ehow1TGJHzhQEcrpQFtucktqD5bvmHtJYZv3MvbyKh5e"
+    },
+    {
+     "signature": "mmxMBSkpWubNWMLyhU4Q9Ai5GipBaNDjYcXMECyAkZEbPXTC7zz8CKjtLHBvvXA4wbFKehEHiR1DJ7rRtYoe3ks",
+     "createdAt": "2026-11-07T21:53:53.000Z",
+     "mint": "3oY7gifTT9QkdUsoPV441fFu3gEt4tmshJKpCSCgpump",
+     "bondingCurve": "Aex7nifWAMx7U6cmcaMzSWTWLJtgEsAbKjD3jR9pgB2Q"
+    },
+    {
+     "signature": "5KGZedDYFKB765b2p4pY2DFyD1uBk9y2hF3R6FeryPzzytnTuBtG212G7mMr3SXikgNUNdiAZxG2FbRFTpYDXS9Y",
+     "createdAt": "2026-11-08T09:51:20.000Z",
+     "mint": "3bdSnop73srtHDXK95Y2kKpiUepJ5aekca18WgZkpump",
+     "bondingCurve": "7R7v5puAeT9X6dHRBrGxRRiPga3jJ9UQWG35HhiW1ErH"
+    },
+    {
+     "signature": "DEyscP4GjrR1VfqYPGqBFZoogePrXTRYtoMfcRrSLZf52erZXXK3ybM7Hg2uzfkGbFzhWxz8XDYhs1FZVqcuAsf",
+     "createdAt": "2026-11-08T02:44:37.000Z",
+     "mint": "HwZAYPDuvBrZ6czqG8WSxTvYNqs6qHZnQL6uAVKfpump",
+     "bondingCurve": "AbQuwT6h1UnRRPUwuFoBxhzaVzPQoCiSs9tznLduBGBQ"
+    },
+    {
+     "signature": "4NruCNY9UtRsqxt3bRTNT5mHdAK7rDWYuRPVruPFNkEMSsWsRDdMEKYu3Kw5C6aFbYZXyeBr9iQMz12FtsuN4zWb",
+     "createdAt": "2026-11-07T23:17:00.000Z",
+     "mint": "8jMzED3Rv6QtS7LJ9hk9C6brCc7dhZemEgBxUkcjhoHy",
+     "bondingCurve": "HFLdve8fneVisWLmLsXhT8n6tmBNi1rypHt7QkCjo9sa"
+    },
+    {
+     "signature": "5xdUS1eLLnz2mg6j6su9jxZeuu52Prkbr7mTtLChzw58jUwpcTQrAvtjtfoiSrYsxXjSrpuoxkAdpseNyyj1sdkh",
+     "createdAt": "2026-11-07T15:12:24.000Z",
+     "mint": "2CitM5qZxPJaV2o7Um44qLK3rGZYTULJTGBQquiqpump",
+     "bondingCurve": "2hDAU6pgm6E5ZTLw889yysbWfaJNhtiJhkhi6Q5GKZwj"
+    },
+    {
+     "signature": "42M5TF5Buzf2wQ1AasDzV76T8cgRvZQPpSkJWRbGnabGJ5kwHmo3kuKmhZxRebzCp5GnS77TSQKB36Cq18FpNro5",
+     "createdAt": "2026-11-08T04:59:24.000Z",
+     "mint": "2CdX622zPKUjuaTfiknxvdNR7QCYjaLJBSC3ia8rQcrm",
+     "bondingCurve": "HLvN57bdW379EHZeD4DM4spN6qzC5NoiCfjhJSv24yGg"
+    },
+    {
+     "signature": "57hh8b1QbQQSq28xNhzY2e7eQPsjpsENCr2w6BtC5SYZ4137S1hMFqYjQ2qg28gX1YLp7sqNSKh4Z4x3TqV7qL5E",
+     "createdAt": "2026-11-07T22:16:25.000Z",
+     "mint": "G7wdFyLpPR5fomm8nLuA9GPmf5oSuhYsa5DEaXowWixi",
+     "bondingCurve": "9FJ8XBB4neoZ5YQdgevc5wno2CzkcXCqXCRxGe82HUqh"
+    },
+    {
+     "signature": "26heg6bWpaCjgSAquELXnW4uyLWTHHp9Hw58tSygazfShQuNeqgbxGLWbHUB59DNQBvfPhBkjjfyxAPPybJP79si",
+     "createdAt": "2026-11-08T08:22:51.000Z",
+     "mint": "EauFTcbZJGfprgj6DXHYcjc5Atmy2UKpK5cEjcnnpump",
+     "bondingCurve": "HBjxrJhJDFa9JXauxBRryfgc2xCxGfLX9DoEe1bjeUGk"
+    },
+    {
+     "signature": "2TKzkWaqpiKiBusFqEQUAiqASFDWJBbihgFjEDqe4H6GGnZCkcfJAifsj6R9G2Ghuajqsns2NwQBYVxPTauXdno3",
+     "createdAt": "2026-11-07T23:41:19.000Z",
+     "mint": "7uaXS1qJbQCjKfNcbJSE7nXoQzExnLTA8Y8M2Z5jpump",
+     "bondingCurve": "GNhtQR21oTMjjPLJiE8c8VXg9FDpBdqdtZeB74AU8U76"
+    },
+    {
+     "signature": "jmPZRu8y2GRrT8mmXn6oMN6RTHAcJnafYMnL8eKkC9mkyN5qCUnjuSctDcDTLg5s8WL83MxN7TLvAF6Bi4dpNZY",
+     "createdAt": "2026-11-08T08:29:29.000Z",
+     "mint": "2Vhu7Pg78GDBFGYi21uj7JsnjmxTeD5m8MAKgTempump",
+     "bondingCurve": "5f6AarcjrEw61zQJ6SwwHsH33jR9q417GoJEPN9FYN4B"
+    },
+    {
+     "signature": "1yWpbkpakL5i1VpW5XuKpotjastzWeZDbmAQ63Tpu77JCEk4zEWJPpAXbgReBjCsmMzxWsY4hhhKk64qyure6gX",
+     "createdAt": "2026-11-08T10:30:13.000Z",
+     "mint": "AbUhzM1AvtcWC8pLbR8AFQ7G4hptLVsW5VUbzPbdpump",
+     "bondingCurve": "Ewu18DrbxqBnhyu9VgyJup1UGAXb5GSWEPLy1EzEcRKc"
+    },
+    {
+     "signature": "25WNviMGgkSf26d6eoJbtLQPM7vVUpP7WzoswaiugKHbMtYkCcibMHy7CjVtUvhdsDQ5pQfcX12M8aqoAyjz3jVm",
+     "createdAt": "2026-11-07T18:58:01.000Z",
+     "mint": "BG4ttLm9fUN26yfyXyBa535iBx4VaGB5WNxyspZu8Vky",
+     "bondingCurve": "CVUrzeSGH1qe312zkvDSsWvUt7Z4eBAaev6rPdNWcDkG"
+    },
+    {
+     "signature": "466FnYWE7uU9LzciQKEfvQbcwTzRUebLVAzJ3a5cvpgUFkHhUzhrM1fLGQVT876owohVjV8DqP3PvZhpFE5cpeRU",
+     "createdAt": "2026-11-07T14:47:22.000Z",
+     "mint": "WPdAfTNzdkVDKk7CFtvSDjvdVvQD9CUqsdouCQTpump",
+     "bondingCurve": "CakFNgxPrrnSMD76Uz3FS2w25SiF5nFrraFibK48tf3P"
+    },
+    {
+     "signature": "4NPASV1wTjwmiELqaR47YQ51mZGub4hJYydpqeczLQRoF8qLHbdGjoc9WhkHnUaQ9DwAEsSzrMWEvDdjA9GdL5Bc",
+     "createdAt": "2026-11-08T12:25:45.000Z",
+     "mint": "98fBjjjdWqCDbUJynecNVCG8oA83sRfSnT9egkBFpump",
+     "bondingCurve": "6dLaVDijsnPaKdLb9uWB8uANxJ6uVb5ECnfby1dNP3QP"
+    },
+    {
+     "signature": "45Bgv3TK4zx6eysUQbPteXEzw8mgHDStGuiFdwFjTZRzfcy4VDFmKcdFfhDYzHktqbMFdSE2EJ7UGnR6G76969oE",
+     "createdAt": "2026-11-07T19:43:30.000Z",
+     "mint": "CZhjvo9kMp7A3VHZWWErR8ce8WH1Kax8rkx9tmv3Hwgk",
+     "bondingCurve": "7DYvv65eh4AQjMm8RKtizVS8roGt5w2qE2vRGomah2eE"
+    },
+    {
+     "signature": "2yb1EHGwiXqenyopmjqjGBQ3iP5twTdrRGgotxzzSQ3P3kBwNHEM1nBNsYNeCCRULnimXUrkpEbef5hsRhEQP9yt",
+     "createdAt": "2026-11-07T21:21:26.000Z",
+     "mint": "96MRjy66WtMX8KdRAzb24BjJ2GAwZ5xtAgQaLvsxpump",
+     "bondingCurve": "3Ym8trHUnY1ekLE4exdaiZD4bfqZg6YwGWiDysWpjgya"
+    },
+    {
+     "signature": "4uPwNAxB5F6jFoSH4Spq7Cgrz9pUnMvDYueLLYxYjF3N1Rti4NyTdg859wEkqrz9gxZVuW3Jyot6BFsKE7jhihrm",
+     "createdAt": "2026-11-07T22:37:41.000Z",
+     "mint": "8qLukgUQaxkNYHyC589f6nqnjoV6LRF49Myu8YQApump",
+     "bondingCurve": "Cb75Hq3UuAHwDfJUyXbpMzmRSvp56GpVDw5gc6VH3mbB"
+    },
+    {
+     "signature": "ECqrCycjvf3J5FKrBTJAbVa3HN3cRrD1SoKpFUweXFVii8rCJKDJJZy5kKFBzsrvtax6yz6ZhcfFjA2uwMG3SFV",
+     "createdAt": "2026-11-07T16:09:01.000Z",
+     "mint": "DpCSbKuXqc6cKx7gRaJH1VT2SdQATMCjMBg5vVtFpump",
+     "bondingCurve": "GuQUwnMD9wMxA7CY9eBiVuc1BNbuDmKsFiL1SAP2CoSV"
+    },
+    {
+     "signature": "5PrrTHZm1aq3hc63uE7UWsL3CXjyZ9S77xmgQSbz1cMYa4TA64YN8ochWSwFFQfjauWA9TAe3YwCVedTaKHXphd7",
+     "createdAt": "2026-11-07T21:33:33.000Z",
+     "mint": "72iCQ2BeV95TdD5memDbsbd5ZnDP3dM2meDcBnhTpump",
+     "bondingCurve": "ASApD71C1deB1Qw3T3YySJtPDyRmYnJ4CJM1Jp3Pa5tZ"
+    },
+    {
+     "signature": "31rtgp7fEcWK7vLUH7BxggG6oewt7CXysmJrADkVXyKYGrxcgiRBatxQkiXMs1yySFt6uyp7MV7c8W6qwKWtAve1",
+     "createdAt": "2026-11-08T02:01:07.000Z",
+     "mint": "3mhyJ3ehquS6eBZSN41HG6XVLw9FnvVN1aEk7Ejcpump",
+     "bondingCurve": "EBXmNnofqiHkf4Hvn7TEbByrRnm51Js9aiz6tMogAn5G"
+    },
+    {
+     "signature": "giGjKrKoPGz8nEShK1V5D1VpnJ5CMQP9Figww7y6PSSMPWj3hx2Jb6Y1WqP5bZY5RShQ3bNe3zw1FiWJGpXY5YK",
+     "createdAt": "2026-11-07T21:05:11.000Z",
+     "mint": "3MRNNmBSDTJ7ymLqVPmVYDzVbatbBLuvYxYQvHdVpump",
+     "bondingCurve": "bMgNFfipBJWfTfMUMU31C3nWCnbjkqtiCimu8xVZZxd"
+    },
+    {
+     "signature": "2uAyKjQ7TQzJ2XSPgyAV9bfHAvV5Y6fa9j6Assn4okWKt8dmLftWiwq8tWU9DrYZbjodvq4jzfQejYyLoBP71AhE",
+     "createdAt": "2026-11-08T02:50:08.000Z",
+     "mint": "FRbnVptDV6QCT9NJAvncYe6zMzQ8jBpbBim17WFPL1kU",
+     "bondingCurve": "C6QvFZD5YNgdn11iT6sUuWrkLQLL6aq9AfNaZLRiTeGK"
+    },
+    {
+     "signature": "LHHaV6AJ36eAKY3cD8Wu8i4DwLm256N9ua81Ktxy2wysh1476UmNx6QmxtzaAHPRtorwVgFpbLc5utaBahfatvQ",
+     "createdAt": "2026-11-07T18:20:12.000Z",
+     "mint": "BjCa66772bfEcDadPAxEGATPLPJ8y1f2ByxbR7pzURdN",
+     "bondingCurve": "7hjR3iaqooTXD4RMJWiFJheQHoNomVgfaDmRUKseA59m"
+    },
+    {
+     "signature": "Pcx7SP4BDyL5f8t6ccJC8uS2hsVp74jymKugsycH7RtUgzUCKcgsCsNDY2EpZjmpyorD1DzUM8zFPzcF1RPzaYQ",
+     "createdAt": "2026-11-07T16:50:41.000Z",
+     "mint": "ErMPwNGgkhCmMkKuDLFb5EE7E2L9u9V5N6H2EfFkpump",
+     "bondingCurve": "6MAewovvry4qvezGwNYmGWAMj6FCqkKrbU7CZZxYi5YS"
+    },
+    {
+     "signature": "5FbwR7i37sfBeHGGWz26Arui8bTJcTj7VuJus4SNnSrkT7m1hCYaXaz7NDhc1R3bkYsa48BRGeFV8g2c8fKVXhD3",
+     "createdAt": "2026-11-07T23:10:14.000Z",
+     "mint": "8yN6DGXRf9HnR2syb8bMTHmXw4qNhRszV4FqCvPqpump",
+     "bondingCurve": "4i3jYFvukgFPVwui35BjLmXjN86CJGR2x2nppVa1mFBv"
+    },
+    {
+     "signature": "2MafdUPBBySwoNJeu8mnobfciE5txc7cZoj9MqCor1pxe2Np66uAv7b6gHtMz2vJaHQrijmRBjEAdN9rP5p9JWG7",
+     "createdAt": "2026-11-07T16:30:48.000Z",
+     "mint": "EoiHro8FzWAitccW5YVLj4Em1U2Mrey4U4mg5Nn2zBdc",
+     "bondingCurve": "7eN7Wg5rKcURW8oiMx8Dm6Z2Rq9gJsTnNQjz6VNom1s7"
+    },
+    {
+     "signature": "4SYsDQaF8Bqqk3acYwiTnTAfugBsyiCytQuAasEzcWgP2jSsjh5F7JBSEVv1A9rYLk64MqcFuTKFkLfAe3526GCW",
+     "createdAt": "2026-11-08T01:36:44.000Z",
+     "mint": "dztC7ny5VJ8SHyBjEFFCR2piVscxvvweYPdN2Lbu3mV",
+     "bondingCurve": "FuzTEJrmamwpPPZSPaZDwDJrtDhMBtNsAtitd1GmZyi7"
+    },
+    {
+     "signature": "4NCo6H5P3rYjNRbtVu6QKNX3qeZ3WzpQiNaRwnLuf5XGK5FoksuFJc8NUunnE5wLiibVVkhDA6t4sVxR5tQKKepW",
+     "createdAt": "2026-11-08T00:51:42.000Z",
+     "mint": "6T82GBroubmE2siDggYnpz41VhhGFMzyUgavMJ2Gpump",
+     "bondingCurve": "Ej6j5psrL9N9xN57mSz1CBrM4GbShYM2f4pBbyLFasin"
+    },
+    {
+     "signature": "2RB8aVZ9Ac8vWJknzByDEdzYmKn9ZzyMWgNTCokJKtMePBCztq9cFwaV5PzWmXb3o5UWz4PG7o8yHQMJEbNcaRq",
+     "createdAt": "2026-11-07T19:28:54.000Z",
+     "mint": "DDk4obHxPMxeL7TPYj8KgdWTLiBbLkSGX7mkyP9UFSjA",
+     "bondingCurve": "GoRyF6wtCWoiphakAGgQL6MsqXZmYGAtmLZCAR6YEXM7"
+    },
+    {
+     "signature": "5AJYaXFhr3FS6fFrXBgasYg4DEcrDViefbjxGaepBA4MUcJQmSrQQPPYXt4XpmMu6Wowcp4Ye9uR5HpuEt85Xv9v",
+     "createdAt": "2026-11-08T02:18:52.000Z",
+     "mint": "mrmYnWofuwASarL3wckYE4tmZGCN3bond9CqCnPpump",
+     "bondingCurve": "6ZKQXdQtL76ENEBxZPNtCnjVUzm85uJ7SZrdYspRiC2o"
+    },
+    {
+     "signature": "2PHgjMeMoYy9EKFWYfJ56fGZVLdcaWwgEHfykykgwoT5zSRFzPzREqnJbrAw988HSYipPJS5HeKB4dpLeQcPSV8M",
+     "createdAt": "2026-11-07T23:44:44.000Z",
+     "mint": "Hf1B17bSHU6s3NbvBikQT8TEHaEDGVjc8pww19Znpump",
+     "bondingCurve": "HBebMi6Y7WnaQq7MeXipEaqngv96YzfXRFGz7rbhNjdQ"
+    },
+    {
+     "signature": "41P7WNiqEgSzBTrgDGRJiJPyVWLC4jKhid6UWXtzXrL3pkKydXfmKJPb7H6QUWtdiqDZ1nJT5MrKbgeqv91xWjWG",
+     "createdAt": "2026-11-07T19:35:12.000Z",
+     "mint": "JAHHh6MbAU4Qkyp52BogCCzeCoiEADoZ2cxpEJ1ypump",
+     "bondingCurve": "9MRb7ZEYRsL9VsGxDsw8cvEwcCcGKmHpBvepJ5VA17d"
+    },
+    {
+     "signature": "57NgQ5W2nWQDhQ2iizzXTkKXRTpZ1XaRwx6ad4h3YhcK7e42VzpxLbHb31DhMHYaBYgWXPmRxpQhJjXp2dNY3EL4",
+     "createdAt": "2026-11-07T16:11:40.000Z",
+     "mint": "B13vi5YsaZmkELCAGodbZdsvXQeqjQBnJkWq6qMapump",
+     "bondingCurve": "4cVk2pynEehnHxY89HM5RuTiHT1kqrqiwatK79VBTp5s"
+    },
+    {
+     "signature": "5tMeWvHQsLT2oW3uUgt2cMpiySWCi5QexrQ5Vo9ccfjVV7usFysDGAvXRgCquD5nt5TSzdNTmJ8jJwjE2yCVMQ7u",
+     "createdAt": "2026-11-08T05:47:54.000Z",
+     "mint": "49gW7jiKAk2mgNTVhXMR8ZB75Jkq19H2fAiHWdk2pump",
+     "bondingCurve": "75uyACB3TU6fDrtowTqWi3ffc7JHmoUvdePhg8eHU3wp"
+    },
+    {
+     "signature": "2mQrBmF5Dwh3awXPvxqao2gwhZYbGHsZ28qe8yfYnhCBHz6S6k7TteBwCrR16oTHTiGWsrRv9dBGy4uP7g8sx11i",
+     "createdAt": "2026-11-07T18:55:32.000Z",
+     "mint": "59a5rqeLBfkbMBT3Kf6ubS7BiDFAcMqRBpEzegYmpump",
+     "bondingCurve": "5Kmx9vXuyf1GH1c6R18XM7dRrC1zmnEBkcHCEDVKNr4D"
+    },
+    {
+     "signature": "3hzGaTCwsMXcQbPyKZjs8DwBgydA4M1hZ6QHFp9C1FD1L36hGYFXczMcYNYcc8UBvuKgpeBUaZ2RYKNb1AwUPDra",
+     "createdAt": "2026-11-07T23:01:31.000Z",
+     "mint": "9B4rYDUvuwCQhDnQqXXeaFUBngBp8WxZ9ARnMNESpump",
+     "bondingCurve": "6DfdcxPeJ7KtNbeP2jeedbyQ43iUXu4J1TsnrnNcuBi7"
+    },
+    {
+     "signature": "4P3yMdhq2dC9u1EGFJ8ERqq1PKoFz3JWbLB1s4PzHVqG5as5RRfLG1T5f3hfn8gdE9jaSbQv9FomcHYGy9ZCXnnY",
+     "createdAt": "2026-11-08T13:46:26.000Z",
+     "mint": "74uRiNsduVJj1i5kwsWZWAYxa3hEV48n1wTUu1Y7pump",
+     "bondingCurve": "DGHQM5nvpHbeUhj3Tf2WCfeEdH8kD8SdC5cwKSH5Zqty"
+    },
+    {
+     "signature": "MEH3ShzsVRdPTguS2ZLSBPwFUCjktJyU39SK9ndQcpHKvGtcZTWBupYCezDxMmK4BZpqvqn5SLopnRvXekYZPyj",
+     "createdAt": "2026-11-07T19:11:36.000Z",
+     "mint": "DCD2sBQj96uMeZXB4uGLL9QWwovKm4wJQhzQ8s5kpump",
+     "bondingCurve": "3Q2zNdMMrvWSHcvE3pMmx4JztPCunmyMtau9QPCe7rUh"
+    },
+    {
+     "signature": "3UfrRoEDfBHws2BxD2K4odZvRUUuzDwodbUhkFRagSXJnkCoLGde2NsWcMVjgQ7PjqPePntAcFvbwwEo7ZVQ2eWj",
+     "createdAt": "2026-11-07T19:42:33.000Z",
+     "mint": "Cc81YZszQ2uYWmt3p1ZVrRdvUQj7Pk4CxJMqNufQDMqc",
+     "bondingCurve": "4BFqqaeDAmURMSMfnF4iVefH7Md5P2hG1Xi9wBVzree7"
+    },
+    {
+     "signature": "26wCs3PMqmmsWhPY7guHpb84f79rdLTo8e9CHZ72UoSaeYnBjYy4hRsztbgWgxgqZuMi9W8VZfm89HJzgVYvy9c6",
+     "createdAt": "2026-11-08T09:58:53.000Z",
+     "mint": "C5ZFp9sgXrxFhv76orUcpG7tKfA38TXu11pNJUmopump",
+     "bondingCurve": "4zQJfAfDZLhs9cbtyD1r2B8sLqpZnhHx8gXjmWVXwbN2"
+    },
+    {
+     "signature": "kZTacj1w4b3QNc9mxbr4nkFiL9GPoML1k3hk9brH8iHKpucd4vkqqj49YTJdZ6PWoor6ypmEWGFKF2a6pSwKBjK",
+     "createdAt": "2026-11-07T14:58:07.000Z",
+     "mint": "FP7Tv8TFvUmUPcsLhjFtwZpwxd5z4QnpMuQYBp2qpump",
+     "bondingCurve": "2SKSRRjBbEf5SDqiu9z2rQGiShq6kuXLxuBqNE6sQNfm"
+    },
+    {
+     "signature": "4qA9LK7YodUZQCx1Ma2jFZQhdFSGMQHYqqsAChr7uPx9MBKhZKVFRvQmZKRfCSMvy8JuameYTR3ZuhG97n1RFtui",
+     "createdAt": "2026-11-08T02:32:16.000Z",
+     "mint": "BnDuwHZEeAqjLoBjLENe54GHttxX1sqE6RbG334gpump",
+     "bondingCurve": "EsU1Gozt5jD5z4Ezkej8Pa7bJgDtCvaiXF4tcZLVhYdw"
+    },
+    {
+     "signature": "L2BGKYEYsToJ7saxQ99iXcFjDiDsujViaVrV4s51skTfHjCtQxJbjnSh6hRc22n1WeaZD8EQGk9cHBE3iVxTybz",
+     "createdAt": "2026-11-07T14:54:06.000Z",
+     "mint": "CksaoVNroabimKj8fTBQaXSiqwyhbppkxbScDruhpump",
+     "bondingCurve": "DoshCd1APibtWTkLS5hz6osFGEWr6XzW1LMmqgcQKfQ4"
+    },
+    {
+     "signature": "4NTKWWDVXpwme9FZbfGK6pg9dxHD2JfDtzo5Y3vJmuVd91sRyQ6AzHCFtSqHcMoe9PvsPbKtwubvzy1yhzPJbE4Y",
+     "createdAt": "2026-11-07T18:45:55.000Z",
+     "mint": "HZmCr9rMksJv2qhg3UwEU4vHGawo33P3Yp5f4vApump",
+     "bondingCurve": "Dd4zL9DUFJrJtyBsx8vh5EWN1GuStu7DKT92YHe6GCDS"
+    },
+    {
+     "signature": "uhQN3seMxvNnwbu2yMZB17pE9d1BWCk68x3NX4YacVbCD3HFXzLKdRKJ3myunoLW3nYCQ3eiugY8VcdqDCM5pxt",
+     "createdAt": "2026-11-07T16:52:01.000Z",
+     "mint": "DmUGGVpesWfTRMYoCMEtGHEuaDBsR9jJq1yifmDcreai",
+     "bondingCurve": "ESczJyQJXp8NAevHDBNVBfKknNPxkhkXL9ax1QVVdKtA"
+    },
+    {
+     "signature": "2potYzeFZw8vtH92F7DKQDJWT9Gez2D7LYddunNhS9UU1gnGRckHMW1EeGoMqR57mcKs8rDNKbfWJGFRucdGv8t7",
+     "createdAt": "2026-11-08T09:01:52.000Z",
+     "mint": "3punPy36UiCA4T1D7uyq1ezZzynfC3JYteWrQsSWpump",
+     "bondingCurve": "E3AbwyDJC62F7uoRFPqPqFfebTmUau96LU9uLrnuE7ri"
+    },
+    {
+     "signature": "3Mt5qEqRpd7mZp3gHymgTx7ip9P9wvsmGRUmcQHDJ5VNkFAyS8bmGi2rPqagRbRM2u4uXNZkdyXhfHkCWtWXZmW1",
+     "createdAt": "2026-11-07T14:38:10.000Z",
+     "mint": "HQQwA1LfGnBHNHmPaukmArSSza7QP5wXR8fxFYUDpyCB",
+     "bondingCurve": "GLmdkCDBZdgowsihHuhZd4amqeiYBuz13KHm2iDWukdo"
+    },
+    {
+     "signature": "4XGXkX2zK5Xqn9GmtC41uQqTi4Aw98Fr1fWqnTfAbZaVUASR7A5Zyw6AinSA8XEj1fwVKyUQfWgnnbkFM3ohY4P1",
+     "createdAt": "2026-11-07T19:03:25.000Z",
+     "mint": "BMAY7oaEXDhYV8nGnaVdVTSEsxUu2MKYxcGiwEMwpump",
+     "bondingCurve": "g66rmJKhmcPcNzE87RiPB43pX5iUKpTQYTeCuMX7MkB"
+    },
+    {
+     "signature": "4waZKRz6TSaMGS8qSWhvuYAs5dXJ3Hj5dp8f5hsTGNJrPQazQ4aq93HxMR7wbSBLmntJNpGQKJov9ZPFPhuHJ3xf",
+     "createdAt": "2026-11-08T04:10:00.000Z",
+     "mint": "wH3x7iG8XEBpCCsy6q7ZCJUZwY5KU6wfnyp5krQpump",
+     "bondingCurve": "7PRdsRQUtCRNZZqmpjRa1tRejBwf3NWW33b2p3aTTTCh"
+    },
+    {
+     "signature": "4WPtKoeCx33PQFB4ow9TnpxSPMgxWzCcyHEbGnZHvLKomUZgRTo56EgBJLECapvX5RsxTRkHMxAnsFjkx4VvBh8w",
+     "createdAt": "2026-11-07T15:45:14.000Z",
+     "mint": "HcupzmAioHtDEXc416dTEMJ3eZf6GzcmNJ9kcBJKpump",
+     "bondingCurve": "8CzP4nFz1rX4hhA9ah3pCUf5ppd9i1pfNAxhBauMnPgm"
+    },
+    {
+     "signature": "5NXVM3hQuEMWVAQNgJayZVGNdsQgRrXDtNCGPh8hK4bNbDrDiCn1bbhU1FFQRbWFRhRx1VQtjM8Mhx75mVjqW3ui",
+     "createdAt": "2026-11-08T02:09:06.000Z",
+     "mint": "B2pDH46qKAStKM6QL6NAzNUSBSrMJXtsi9SZQj59pump",
+     "bondingCurve": "7ksNV7x1gkeDhGKKRP9VDyaUHTYJzMGw33RT8MdkFxgU"
+    },
+    {
+     "signature": "21F28pATbUtfCKS38XCJTgndiC3AmTKawBL5s9egVi1uDRpzHhhpZH8JR7dfVqtXJWBdiqRYDayWwpw33KyfvLvz",
+     "createdAt": "2026-11-07T14:45:37.000Z",
+     "mint": "6Cb6HwGAN3FV2eynHcf6j67BeMgVdAGvS3MXPq5Npump",
+     "bondingCurve": "Ga9ZMGfL6Sj4k4Gw3vyiLu981UHvvuo5shDetasPjaFw"
+    },
+    {
+     "signature": "55f5EYE4eRqNUo5N3ExH1h1fpUZfnJLhhciVF6xis1aNqrNeceNHkfz4ucqd3PPxTYETpn4auVLEA7Wptu2ZCHyy",
+     "createdAt": "2026-11-08T05:45:22.000Z",
+     "mint": "8wM3RhhDZWz95GJej5kfv2o6YWAKgH6r26BHVYzLpump",
+     "bondingCurve": "EcB4HRTFteS4MKEmAUewv2dBrFvF485uMjAj8z3qxn4q"
+    },
+    {
+     "signature": "2pdat581usHXR28KREYoVnVG43fRyAd5Et6U2BvR5TraiMbKf4DGqFJkyMcPKuqz9rtk9w7z8YuaexmwSouS7TiR",
+     "createdAt": "2026-11-07T16:52:24.000Z",
+     "mint": "65wRmHYiA9HjHFboktGab5H8LaoXEygKR8oWCYBcpump",
+     "bondingCurve": "HzBYxdYeMvH8LwX9dhXspgV5Y62tCD6Tcme48o6MUB9m"
+    },
+    {
+     "signature": "3Nmyxx2pZkhRitC2dDkFpJx1Esby6xWqZEjTiaFqvmaa3DTAPLxU9WV8RwNVm6jVbgMmPQnKCDPxRe9Xu2dofqpL",
+     "createdAt": "2026-11-08T14:05:19.000Z",
+     "mint": "6Ws3a4HyFxYi3eQXsDe7p8j8fnNd1g28VxVmx4LWpump",
+     "bondingCurve": "8Ednr9TT4J1eZxvapvx6rDBXkxgy77LcRYE3pfbmpp2x"
+    },
+    {
+     "signature": "3cLyGXbRU8j93pd5kjGMz5sYEFdVNNec4kQg7jtokPPA8WTDXVYXJoNw67SHRVSkGMvy1CeBTLS3bARwDiiJ6cnp",
+     "createdAt": "2026-11-07T15:23:18.000Z",
+     "mint": "6BPEDnwGhoPcFv9kjWzuWdSf3eyHT8fuxTPsQ6qfpump",
+     "bondingCurve": "6j1KhSN1yq1UG9CyymeFqNiPYzjtW2ANrDWcYGxUgXzL"
+    },
+    {
+     "signature": "3io281tkVPvLcWtFd7uNbnTYHSPFqEiX1szwyDEtawFe1UU6wrVbV6NXG7wqoXq13V4am2HZER6mm7xd6SEf6TiN",
+     "createdAt": "2026-11-08T05:55:31.000Z",
+     "mint": "Dhxg24GPxpg76VG6XXpRF76RXQNeMCyrB2BSqPCKpump",
+     "bondingCurve": "7JotQsYbUiPprkfVoA6nhk326tZVDTJR8STNne3nJPXy"
+    },
+    {
+     "signature": "23M8rHxdxtJVSuuN8Bi3MbXRRr2GVHzeBRXNE5nHmfiUeH5TRwgQJA64Qe5pnDrTP3ZH5xDaUnGHoQekFY772mX7",
+     "createdAt": "2026-11-07T15:46:37.000Z",
+     "mint": "4gUWPQjZanBzLRVBmmEPgwNBuop5sFnBwdQhymnjpump",
+     "bondingCurve": "A7THvEP6opW9n2SkRddwMycrHnpRGoHCojDnFuxeezrF"
+    },
+    {
+     "signature": "58hLgESZ7nTPxHCoFFwuZJzwjBxcxbhQkFMVC7S7kuxjCoKfHdGkNE34xAeeCuXi4YEjKEurQviyavze71UvgXeX",
+     "createdAt": "2026-11-08T05:35:38.000Z",
+     "mint": "2g8SE7ojXQ8W3tkhuQXcHfVUzzg3Fg6xCrJSXRjvpump",
+     "bondingCurve": "FwKR7hdtjsHirr4Lgn6QPKEcCafTvcRxQGgiGpyNyyyH"
+    },
+    {
+     "signature": "53iEdv41vECosdyirPLHbaXMdw2wXmFdPp8PN8xx4iuiRahGj3LWpqYHQFFhsBJss61AKX147FJNYN1V8BSHrusN",
+     "createdAt": "2026-11-08T08:42:00.000Z",
+     "mint": "8XpdxcZCLiLwQAc3c3tdAhLpJzsx7imSDckvcxE4pump",
+     "bondingCurve": "6APiMyKMEWVwV54jvv44e1ioKFDVy9dmPzBg8pXM496e"
+    },
+    {
+     "signature": "3XWd7qjFBLnANEJbmTnVsMzHLXdWmFzosQb7C8zHu9D6qCNG5dEvSP64JhkaxKJSYHq6fDxMSHGRQBLtyYTitewB",
+     "createdAt": "2026-11-07T21:05:37.000Z",
+     "mint": "BE8HjmUTuRnwhRcyudabAkRT8gmKbn1PYyTRo7kmpump",
+     "bondingCurve": "4QhdGbgHftqS9k8uxC7YQDjkGiunfUD2EfPNPvBST9WK"
+    },
+    {
+     "signature": "34sdBvcqQyyPZYQSkaKpF2hvH7ezZbyoMXGRxB64rMc1StxPubhLBFM4X7Sv1nyy1ajSkmdpiwjBuB1S54MMfGLu",
+     "createdAt": "2026-11-07T21:07:13.000Z",
+     "mint": "EggnppRJ7hXTg4NkvezyBa674yXFPyVEuur3djjzpump",
+     "bondingCurve": "BVREuJCZZGHAFnjiNJTi3F7rbL8xqk4XxG6LfAZ3yXox"
+    },
+    {
+     "signature": "fkXAubZjqackKjVyyMiYDgZPHo9xdMyXBuHBA8eV66eSU8oQ29ovDnGix6nZytGQXP25eKXG3CNRFbBEzDAkzZy",
+     "createdAt": "2026-11-08T14:00:40.000Z",
+     "mint": "BDK6cc8NY1JHnpEVQkuEuD4Dak6vTkZHTPB8Jzappump",
+     "bondingCurve": "4KxMPzZ7KYs8MSvqnryrTbm6Fvicd27Biqhx5yX3jibv"
+    },
+    {
+     "signature": "2fuhCE2h2QeZ6WTs2HtqHD5Bp6qRcH1MazAKPkmB1np7fgf692P4wK9dCf6dLKcNEt6e3prhBvfuWR4fkoWxTHmx",
+     "createdAt": "2026-11-08T06:32:55.000Z",
+     "mint": "B1YTc2mPjxZLEVWDPMLMN3ttWoxgv9z2a1eP7abWpump",
+     "bondingCurve": "5xr1YkgoL3vyVjXXyM2BkzwAEWDJtbhBvCtNbm2XYNqf"
+    },
+    {
+     "signature": "jzPY4gF7wGcYoC8gxgSaZkHvErGx9MEBWq8baAT6yzRQh3HW4KdhNhSaXUNURXmkaovdyAK4SAtRcgWzov3mmjs",
+     "createdAt": "2026-11-07T16:35:01.000Z",
+     "mint": "CdAFpq5EwG5DS2VG1e8w48PFz7dUDJ65bHzDPT16pump",
+     "bondingCurve": "F8HUh1vBLKZbWn7ZenKRAyY1C4A6c5ofaC1iAZGyS2Nw"
+    },
+    {
+     "signature": "4SAbMKHRYA3ytBnWkUnNuYKDbDhZaaxP9s63H1uGQ2ddE2Qer9PKhzY3Ma48ojbXEyEHrfoghTj4aLJ6Xo2VJmnV",
+     "createdAt": "2026-11-08T11:39:41.000Z",
+     "mint": "BtgVt7buKh1KCmzRwq7BYL9BWKV4XVXJBffEpRdwpump",
+     "bondingCurve": "2BSVGrcez8uxHyC7opDEGd828GGimo8FzDo8c9ZEPATh"
+    },
+    {
+     "signature": "3yC9bkKX3JAZvkuAauQTVYUhAsSNnpeVvGXhRtGDcQLSeL4bLsNgX9RxcQeFT3mQ4ZXgPXLEPULFDPZgQPi3Nfjk",
+     "createdAt": "2026-11-07T16:46:03.000Z",
+     "mint": "y6Z2CxhqBWtzwQ6MmKLFLJvaHW2YWmEGKfnyQPzpump",
+     "bondingCurve": "2BzZorNa3mgYWX6ihL53jnhkM8tbPjyaP7dwHptCxn6s"
+    },
+    {
+     "signature": "27Db3Z7pPndh9rLVCkCJX8aeageVYf6ojh4aCDw9bk7EYUgKgR73yHMmgyqzpZkyvaiRq7PjcBQ92CysYmt82sP6",
+     "createdAt": "2026-11-07T17:21:48.000Z",
+     "mint": "HUVLvYqQjcUEbm6YKhxZ71oRUHruwBuriyys4Pjzpump",
+     "bondingCurve": "E7kJ4a7ca6Xit2hPDye6N6xhZrMqMFWNquKPVwpXt8Jk"
+    },
+    {
+     "signature": "47B1tRnPzs28Z4rx9gBiQFYcdw4Jcdj14iYrCJ6g73RVKevRajDvhbkZXMNqxT2JWRF5ptL9jtYvGiVz5LM6oFiC",
+     "createdAt": "2026-11-07T23:39:43.000Z",
+     "mint": "5vJ5wfnTJv1Bmm3XcTXBSsXZt5CVhHmNvHPh6csnpump",
+     "bondingCurve": "DqbUmuvDE1FN2QToNyKboxWRgftYUsGHJXafnabKbjJT"
+    },
+    {
+     "signature": "5MeBtE27pUkdz7AeE3x1o7pGxux5TEPuawVd4i1hQAjrLbCcTzmPWSPb8kE77bjRw3ZS8BQJbLZXSXiHBYFvrcr",
+     "createdAt": "2026-11-07T21:08:55.000Z",
+     "mint": "5Uxa5Pkdx9sdjGr9DWDwPRv2F7tbewWbXJRMCLBtpump",
+     "bondingCurve": "ECczhQsWBfUEAojR92ZD8PLP6U9BJgMfECZGowoffnc9"
+    },
+    {
+     "signature": "4dNWy2WvSy45LuMngdqCGaagZeCo3z3JN3M4nxV6beFPz7TzeHh2W5qaVxULFdraDV2VMoUsycmArTEr5mVM3szB",
+     "createdAt": "2026-11-07T20:01:17.000Z",
+     "mint": "E4Nb6UfcSef1v8hfSxyfVpFLe17ENKt3LNbYE2gspump",
+     "bondingCurve": "AuXrMNdP22Ng7CAFaRzUiHJFE42k6wkASge4p1mgnGA8"
+    },
+    {
+     "signature": "59u7a6CXjbNNThXGG1deaTmhzdJURc3kYds11ySLpGAx7H6H8opTRs9RnuZoxV1ug1J7Q6CFvgDdUGYBw4Ce4CvN",
+     "createdAt": "2026-11-08T00:42:02.000Z",
+     "mint": "Gy3QuCnwj2tA6ocUV9vkRnRtv8wa6Wp6i54ahrAMpump",
+     "bondingCurve": "8qwc7UJDPsFhPZLxdcfG375wMx6JBp98jJ8T7iumydv3"
+    },
+    {
+     "signature": "554N7izFZeZxpgk6cqfwgRubE45qb3t392UGUJ5U9RaUz75tnhQzVTfjhsg1QgBKjhyPUdi5xpy53fsKc3Cup8es",
+     "createdAt": "2026-11-07T16:43:03.000Z",
+     "mint": "BBQAAGqUmyJp4mn24t57VMdsjGM8tHzQLJPuLXEkpump",
+     "bondingCurve": "6JGd4EyaMnHiwQUUYh5yoKF5nGkYh5pk9DifmmZQHvpY"
+    },
+    {
+     "signature": "7Xovd8WYsur78FAV2NQssAV7MEGLibNVAJE2wappAVRvEGUuY55oSwKtJ8QQJSwj6Ty9oDwsx9JyPSnfaeSAK62",
+     "createdAt": "2026-11-07T22:05:59.000Z",
+     "mint": "3KR7NNPY4NxpSYPAmjyghVcdXk61Joix1K46Pv6rpump",
+     "bondingCurve": "6tLnKJzmz1yDVSLs79RakGVtz7p4sgTYKCbAyCRAVrJn"
+    },
+    {
+     "signature": "2gfGDP6JZonfKkNPjurjmjW6wk32pRbKNGvg99dpgCvs1KEFDsTZwQp1EtsshZp3p5poWjn9HnaaZ6HQDCFw7ip",
+     "createdAt": "2026-11-07T23:36:43.000Z",
+     "mint": "3aM43Dy9E7McfKCFN3RLrJ6mBGcd4t51P7KuCxGTpump",
+     "bondingCurve": "HCRiadyfDCFPfVNJq8MhGEe8GA2dBySn96rpgn4uxtns"
+    },
+    {
+     "signature": "47WX57rrrDDufr4L2kRkc2Sm59pvor5Tjph3v6yPRBks1Ry1ryDG8VAEvxVfCgMGDsXhGrvQK8JpGPZssBY5xmYQ",
+     "createdAt": "2026-11-08T02:17:45.000Z",
+     "mint": "GDJirBMXnDgcrEBkxAnyPYyKxR6Q2tbvwPdM2kfBpump",
+     "bondingCurve": "575LspXpfEfKVyrtgwnUsCiSQks3wdqeiLm6MANnzoQJ"
+    },
+    {
+     "signature": "vAJ4zpqEE8pat5qFhLYz64S22oPsjSYTQnph9EUDXBD4xTysnpavw93BuuAsANPof5VNG5LtVNcXmWZow4seWxy",
+     "createdAt": "2026-11-08T02:11:04.000Z",
+     "mint": "DPu37dfovdEYn56w3Vefy6vSU8nCMJEZhRq1r5Qvpump",
+     "bondingCurve": "CVfDenR5bAA87rW5AVoM4cTfWZ9nE87vYfQb25LiBR5m"
+    },
+    {
+     "signature": "3MB2Hnf8QPaJtyxFpUNpsY337hNUeFs3dYtZqhkccx41HR2BfK3Zwe55xNi7QmZBWRwNunniS3nenPci7KHpLtBs",
+     "createdAt": "2026-11-08T02:28:30.000Z",
+     "mint": "8CCmzbeVpzaiZmspXKYKTThbWCLQF9VpUihZE1yCpump",
+     "bondingCurve": "fAtgUMWExukYkzt6ijG2HLkVfnRd5wgimWmhfW1kjHj"
+    }
+   ]
+  }
+ ],
+ "retentionHours": [
+  {
+   "cohort": 1,
+   "hourStart": "2026-12-06T16:04:21.000Z",
+   "onchainCreations": 1618
+  },
+  {
+   "cohort": 1,
+   "hourStart": "2026-12-06T22:04:21.000Z",
+   "onchainCreations": 2129
+  },
+  {
+   "cohort": 1,
+   "hourStart": "2026-12-07T04:04:21.000Z",
+   "onchainCreations": 1635
+  },
+  {
+   "cohort": 1,
+   "hourStart": "2026-12-07T10:04:21.000Z",
+   "onchainCreations": 1263
+  },
+  {
+   "cohort": 7,
+   "hourStart": "2026-11-30T16:26:22.000Z",
+   "onchainCreations": 2387
+  },
+  {
+   "cohort": 7,
+   "hourStart": "2026-11-30T22:26:22.000Z",
+   "onchainCreations": 2432
+  },
+  {
+   "cohort": 7,
+   "hourStart": "2026-12-01T04:26:22.000Z",
+   "onchainCreations": 1624
+  },
+  {
+   "cohort": 7,
+   "hourStart": "2026-12-01T10:26:22.000Z",
+   "onchainCreations": 1508
+  },
+  {
+   "cohort": 30,
+   "hourStart": "2026-11-07T16:49:36.000Z",
+   "onchainCreations": 2217
+  },
+  {
+   "cohort": 30,
+   "hourStart": "2026-11-07T22:49:36.000Z",
+   "onchainCreations": 1977
+  },
+  {
+   "cohort": 30,
+   "hourStart": "2026-11-08T04:49:36.000Z",
+   "onchainCreations": 1565
+  },
+  {
+   "cohort": 30,
+   "hourStart": "2026-11-08T10:49:36.000Z",
+   "onchainCreations": 1114
+  }
+ ]
+}
