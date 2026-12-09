@@ -28,6 +28,12 @@ export function Observatory() {
       <section className="hero">
         <div className="eyebrow mono">Fig. 0 · pump.fun · Solana · {cohorts.length} random cohorts · {isLive() ? 'live re-observation' : 'private snapshot'}</div>
         <h1>Follow the token beyond the launchpad.<br /><em>See what the index misses.</em></h1>
+        <p className="thesis">Most launchpad studies start from the index. <b>We start from the chain.</b></p>
+        <ol className="pipeline" aria-label="How every number on this page is made">
+          <li><span className="step mono">1 · Solana</span><b>{drawn} launches drawn at random</b> from {launches.toLocaleString('en-US')} pump.fun creations signed on-chain</li>
+          <li><span className="step mono idx">2 · CoinGecko API</span><b>The same tokens, looked up live</b> in the on-chain index, including the ones it no longer returns</li>
+          <li><span className="step mono both">3 · Same moment</span><b>Two readings side by side:</b> the index's total reserve vs the SOL actually in the curve</li>
+        </ol>
         <div className="contrast" role="group" aria-label="Headline comparison">
           <div className="side index">
             <div className="big-n mono">{cv.indexAtLeast}<span>/{cv.n}</span></div>
@@ -39,6 +45,19 @@ export function Observatory() {
             <div>hold ≥ ${L.toLocaleString('en-US')} of quote reserves on <b>Solana</b> (largest: {fmtUsd(cv.chainMax)})</div>
           </div>
         </div>
+        {cv.indexUsd > 0 && (() => {
+          const q = Math.min(1, cv.quoteUsd / cv.indexUsd);
+          return (
+            <figure className="composition" aria-label="What the index's total reserve is made of">
+              <figcaption className="mono small">What the index's total reserve is made of · all {cv.n} curves above, summed</figcaption>
+              <div className="comp-bar" role="img" aria-label={`${fmtPct(q)} SOL deposited, ${fmtPct(1 - q)} everything else`}>
+                <span className="rest" style={{ width: `${(1 - q) * 100}%` }}>{fmtUsd(cv.indexUsd - cv.quoteUsd)} · mostly the launch token's own unsold supply, valued at the marginal price</span>
+                <span className="sol" style={{ width: `${Math.max(q * 100, 0.6)}%` }} />
+              </div>
+              <div className="comp-legend mono small"><span className="i">■ index total reserve {fmtUsd(cv.indexUsd)}</span><span className="c">■ SOL actually deposited (read on Solana) {fmtUsd(cv.quoteUsd)} = {fmtPct(q)}</span></div>
+            </figure>
+          );
+        })()}
         <p className="lede">
           Same curves, same moment, same threshold. The two numbers measure different things, and both are correct. The index's
           total reserve is mostly the launch token's own unsold supply. The quote reserve is the SOL (or other quote asset)

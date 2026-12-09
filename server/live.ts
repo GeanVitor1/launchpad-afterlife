@@ -182,10 +182,19 @@ export function createLive(sample: ChainSample, cfg: LiveConfig) {
   const cache = new Map<string, CacheEntry>(), lastGood = new Map<string, CacheEntry>(), inflight = new Map<string, Promise<SectionResult>>();
   const sections = [...sample.cohorts.map((c) => `cohort-${c.meta.ageDays}`), 'retention'];
   const estimate = (s: string) => (s === 'retention' ? Math.min(400, 100 * cfg.retentionHoursPerCohort) : CHAIN_SECTION_COST);
+  // Reserva local do custo das atualizações em andamento: seções pedidas ao mesmo tempo (o primeiro visitante depois que o
+  // Render acorda pede as 4) somam o que as anteriores ainda vão gastar e que o contador /key ainda não mostra.
+  let reserved = 0;
 
   async function build(section: string): Promise<SectionResult> {
     const cg = new CoinGecko(cfg.key!, budget, cfg.fetcher, cfg.retryMs), rpc = new SolanaRpc(cfg.rpcUrl, cfg.fetcher, cfg.retryMs);
-    await globalGuard(cg, cfg, estimate(section));
+    const cost = estimate(section), ahead = reserved;
+    reserved += cost;
+    try { await globalGuard(cg, cfg, ahead + cost); } catch (e) { reserved -= cost; throw e; }
+    try { return await buildSection(section, cg, rpc); } finally { reserved -= cost; }
+  }
+
+  async function buildSection(section: string, cg: CoinGecko, rpc: SolanaRpc): Promise<SectionResult> {
     const meta = (fetchedAt: string, errors: string[]): LiveMeta => ({ section, fetchedAt, finishedAt: new Date().toISOString(), servedAt: '', fromCache: false,
       stale: false, ttlMinutes: cfg.ttlMinutes, nextRefreshAfter: '', calls: { coingecko: cg.calls, solana: rpc.calls }, errors });
     if (section === 'retention') {

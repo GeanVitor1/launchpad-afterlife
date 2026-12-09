@@ -102,12 +102,14 @@ export function curveVsIndex(L: number = PRIMARY.minLiquidityUsd) {
     const act = c.tokens.filter((t) => classify(t) !== 'invalid' && t.indexStatus === 'indexed' && t.graduated === false && t.pools.some((p) => p.isOwnCurve) && t.curveRealQuoteUsd != null);
     const own = (t: Token) => t.pools.find((p) => p.isOwnCurve)!.reserveUsd;
     return { ageDays: c.meta.ageDays, n: act.length, indexAtLeast: act.filter((t) => own(t) >= L).length,
-      chainAtLeast: act.filter((t) => (t.curveRealQuoteUsd as number) >= L).length, chainMax: Math.max(0, ...act.map((t) => t.curveRealQuoteUsd as number)) };
+      chainAtLeast: act.filter((t) => (t.curveRealQuoteUsd as number) >= L).length, chainMax: Math.max(0, ...act.map((t) => t.curveRealQuoteUsd as number)),
+      indexUsd: act.reduce((x, t) => x + own(t), 0), quoteUsd: act.reduce((x, t) => x + (t.curveRealQuoteUsd as number), 0) };
   });
   const grad = allTokens.filter((t) => classify(t) !== 'invalid' && t.indexStatus === 'indexed' && t.graduated === true);
   const ammAtLeast = grad.filter((t) => t.pools.filter((p) => !p.isOwnCurve).reduce((a, p) => a + p.reserveUsd, 0) >= L).length;
-  const sum = (k: 'n' | 'indexAtLeast' | 'chainAtLeast') => per.reduce((a, x) => a + x[k], 0);
+  const sum = (k: 'n' | 'indexAtLeast' | 'chainAtLeast' | 'indexUsd' | 'quoteUsd') => per.reduce((a, x) => a + x[k], 0);
   return { per, n: sum('n'), indexAtLeast: sum('indexAtLeast'), chainAtLeast: sum('chainAtLeast'), chainMax: Math.max(0, ...per.map((x) => x.chainMax)),
+    indexUsd: sum('indexUsd'), quoteUsd: sum('quoteUsd'),
     graduated: grad.length, graduatedAmmAtLeast: ammAtLeast };
 }
 

@@ -205,6 +205,28 @@ describe('global quota guard (CoinGecko usage counter, shared by every instance)
     } finally { Date.now = realNow; }
   });
 
+  it('concurrent refreshes reserve their cost: two sections requested at once cannot both pass the same usage reading', async () => {
+    let used = 0, keyReads = 0, dataCalls = 0;
+    const base = mockNet();
+    const fetcher = (u: string, i?: RequestInit) => {
+      if (u.endsWith('/key')) { keyReads++; return Promise.resolve(new Response(JSON.stringify({ api_key_current_total_monthly_calls: used }))); }
+      return base.fetcher(u, i).then((res) => { if (u.includes('coingecko')) { dataCalls++; used += 150; } return res; });
+    };
+    const realNow = Date.now;
+    try {
+      // ritmo permitido = uso inicial + espaço para UMA seção de coorte (custo estimado 110 + folga)
+      const start = Date.UTC(2026, 11, 1), end = Date.UTC(2027, 0, 1);
+      Date.now = () => start + Math.ceil(((200) * (end - start)) / 1_000_000);
+      const live = createLive(SAMPLE, cfg({ fetcher, monthlyCap: 1_000_000, paceSlack: 0 }));
+      const rs = await Promise.all(['cohort-1', 'retention'].map((s) => live.handle(req(`/api/live/${s}`))));
+      const ok = rs.filter((r) => r.status === 200).length;
+      expect(ok).toBe(1);                       // só a primeira coube no ritmo
+      expect(rs[1].status).toBe(503);              // sem a reserva, as duas leriam uso 0 e passariam
+      expect(keyReads).toBe(2);                 // cada seção leu o contador
+      expect(used).toBeGreaterThan(0);
+    } finally { Date.now = realNow; }
+  });
+
   it('fails closed when the usage check is unavailable', async () => {
     const net = mockNet({ keyFails: true }), live = createLive(SAMPLE, cfg({ fetcher: net.fetcher }));
     const r = await live.handle(req('/api/live/retention'));

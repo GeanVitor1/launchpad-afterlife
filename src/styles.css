@@ -274,3 +274,20 @@ tbody tr { cursor: pointer; transition: background .12s; } tbody tr:hover { back
 /* V121 — rótulo HISTORICAL ocupa a largura toda (o header de .finding é grid de 52px + 1fr) */
 .finding.historical > header { display: block; max-width: 900px; }
 .finding.historical .eyebrow { overflow-wrap: normal; word-break: normal; }
+
+/* V124: tese, pipeline e composição da reserva no topo do Observatory */
+.thesis { font-size: 20px; color: #d7d0c2; margin: 10px 0 16px; } .thesis b { color: var(--chain); font-weight: 500; }
+.pipeline { list-style: none; padding: 0; margin: 0 0 6px; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 10px; max-width: 980px; }
+.pipeline li { border: 1px solid var(--rule-2); border-radius: 10px; padding: 10px 14px; font-size: 14px; color: #cfc8ba; background: var(--panel); }
+.pipeline li b { color: var(--text); font-weight: 500; }
+.pipeline .step { display: block; font-size: 11px; letter-spacing: .12em; text-transform: uppercase; color: var(--chain); margin-bottom: 4px; }
+.pipeline .step.idx { color: var(--index); } .pipeline .step.both { color: var(--muted); }
+.composition { margin: 0 0 22px; max-width: 980px; }
+.composition figcaption { color: var(--muted); margin-bottom: 6px; }
+.comp-bar { display: flex; height: 30px; border-radius: 6px; overflow: hidden; border: 1px solid var(--rule-2); }
+.comp-bar .rest { background: rgba(232,176,75,.22); color: #e8dcc0; font-size: 12.5px; display: flex; align-items: center; padding: 0 10px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.comp-bar .sol { background: var(--chain); }
+.comp-legend { display: flex; flex-wrap: wrap; gap: 4px 20px; margin-top: 6px; } .comp-legend .i { color: var(--index); } .comp-legend .c { color: var(--chain); }
+@media (max-width: 760px) { .pipeline { grid-template-columns: 1fr; } .thesis { font-size: 17px; } }
+.boot-wait { color: var(--muted); }
+.pipeline li::before { content: none; display: none; }

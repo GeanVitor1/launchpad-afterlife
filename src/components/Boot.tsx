@@ -13,6 +13,9 @@ export function Boot({ children }: { children: () => React.ReactNode }) {
   const [progress, setProgress] = useState<Progress>({});
   const [err, setErr] = useState<{ code: string; message: string } | null>(null);
   const [attempt, setAttempt] = useState(0);
+  const [elapsed, setElapsed] = useState(0);
+  useEffect(() => { if (state !== 'loading') return; const t0 = Date.now(); setElapsed(0);
+    const id = setInterval(() => setElapsed(Math.round((Date.now() - t0) / 1000)), 1000); return () => clearInterval(id); }, [state, attempt]);
   const wantPrivate = privateSnapshotAvailable && new URLSearchParams(window.location.search).get('source') === 'private-snapshot';
 
   useEffect(() => {
@@ -45,8 +48,11 @@ export function Boot({ children }: { children: () => React.ReactNode }) {
           {state === 'loading' ? (
             <>
               <h1>Reading the chain and the index <em>now</em>…</h1>
-              <p className="lede">The server re-checks the pre-registered random sample: bonding-curve state on Solana and the same tokens on the
-                CoinGecko API. The first load after a refresh window can take up to a minute; later visitors get the cached result.</p>
+              <p className="thesis">Most launchpad studies start from the index. <b>We start from the chain.</b></p>
+              <p className="lede">The server re-checks the pre-registered random sample: 300 pump.fun launches drawn on Solana, their bonding
+                curves read on-chain, and the same tokens looked up on the CoinGecko API. A fresh check takes about a minute; later
+                visitors get the cached result (up to 6 hours old) instantly.</p>
+              <p className="boot-wait mono small">{elapsed}s · nothing is shown until real data arrives{elapsed >= 45 ? ' · still working: the free host may have just woken up' : ''}</p>
               <ul className="boot-list mono small" aria-live="polite">
                 {Object.keys(progress).length === 0 && <li><span className="bdot" /> Contacting the app server…</li>}
                 {Object.entries(progress).map(([s, st]) => (
